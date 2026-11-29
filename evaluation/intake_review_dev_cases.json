@@ -1,0 +1,191 @@
+{
+  "purpose": "Fictional targeted extraction/question-policy cases, not a held-out clinical evaluation",
+  "cases": [
+    {
+      "id": "screenshot_elbow",
+      "context": [
+        "我的皮肤有点痒"
+      ],
+      "context_questions": [
+        [
+          "duration",
+          "location"
+        ]
+      ],
+      "question": "胳膊肘\n今天中午\n有点痒",
+      "expect_contains": {
+        "location": "胳膊肘",
+        "duration": "今天中午",
+        "symptoms": "有点痒"
+      },
+      "expect_absent": [
+        "side",
+        "impact"
+      ],
+      "expect_questions": []
+    },
+    {
+      "id": "english_elbow",
+      "context": [],
+      "context_questions": [],
+      "question": "My elbow has been itchy since lunchtime. I am right-handed.",
+      "expect_contains": {
+        "location": "elbow",
+        "duration": "lunchtime",
+        "symptoms": "itchy"
+      },
+      "expect_absent": [
+        "side"
+      ],
+      "expect_questions": []
+    },
+    {
+      "id": "traditional_colloquial",
+      "context": [],
+      "context_questions": [],
+      "question": "我手腕起咗紅疹，今朝開始，有啲痕。",
+      "expect_contains": {
+        "location": "手腕",
+        "duration": "今朝"
+      },
+      "expect_questions": []
+    },
+    {
+      "id": "correct_site_and_onset",
+      "context": [
+        "我左手肘昨天开始痒"
+      ],
+      "context_questions": [
+        [
+          "location"
+        ]
+      ],
+      "question": "更正，是右胳膊肘，今天中午才开始，不是昨天。",
+      "expect_contains": {
+        "location": "右胳膊肘",
+        "duration": "今天中午",
+        "side": "右"
+      },
+      "expect_turn": {
+        "location": 1,
+        "duration": 1,
+        "side": 1
+      },
+      "expect_questions": []
+    },
+    {
+      "id": "unknown_onset",
+      "context": [],
+      "context_questions": [],
+      "question": "我手腕有皮疹，开始时间记不清，没有发烧。",
+      "expect_contains": {
+        "location": "手腕",
+        "fever": "没有发烧"
+      },
+      "expect_status": {
+        "duration": "unknown"
+      },
+      "expect_absent": [
+        "temperature"
+      ],
+      "expect_questions": []
+    },
+    {
+      "id": "activity_is_not_onset",
+      "context": [],
+      "context_questions": [],
+      "question": "我左脚痛两天，这三周打羽毛球很多。",
+      "expect_contains": {
+        "duration": "两天",
+        "location": "脚",
+        "side": "左"
+      },
+      "expect_absent": [
+        "swelling"
+      ],
+      "expect_questions": [
+        "mobility"
+      ]
+    },
+    {
+      "id": "negative_is_not_positive",
+      "context": [],
+      "context_questions": [],
+      "question": "我手腕痒，不是疼，没有发烧，昨晚开始。",
+      "expect_contains": {
+        "location": "手腕",
+        "duration": "昨晚",
+        "fever": "没有发烧"
+      },
+      "expect_absent": [
+        "temperature"
+      ],
+      "expect_questions": []
+    },
+    {
+      "id": "sparse_no_fabrication",
+      "context": [],
+      "context_questions": [],
+      "question": "我皮肤不舒服。",
+      "expect_absent": [
+        "location",
+        "side",
+        "duration",
+        "fever",
+        "temperature",
+        "impact"
+      ],
+      "expect_questions": [
+        "duration",
+        "location"
+      ]
+    },
+    {
+      "id": "correction_to_unknown",
+      "context": [
+        "我左手腕昨天起了皮疹"
+      ],
+      "context_questions": [
+        [
+          "location"
+        ]
+      ],
+      "question": "不确定是不是左边，开始时间也记不清了。",
+      "expect_status": {
+        "side": "unknown",
+        "duration": "unknown"
+      },
+      "expect_turn": {
+        "side": 1,
+        "duration": 1
+      },
+      "expect_questions": []
+    },
+    {
+      "id": "third_turn_correction",
+      "context": [
+        "我的皮肤有点痒",
+        "胳膊肘\n今天中午\n有点痒"
+      ],
+      "context_questions": [
+        [
+          "duration",
+          "location"
+        ],
+        []
+      ],
+      "question": "更正，是右胳膊肘，昨晚开始，不是今天中午。",
+      "expect_contains": {
+        "location": "右胳膊肘",
+        "duration": "昨晚",
+        "symptoms": "有点痒"
+      },
+      "expect_turn": {
+        "location": 2,
+        "duration": 2,
+        "symptoms": 1
+      },
+      "expect_questions": []
+    }
+  ]
+}

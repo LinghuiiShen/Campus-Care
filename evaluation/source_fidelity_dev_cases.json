@@ -1,0 +1,196 @@
+{
+  "split": "development_source_fidelity",
+  "cases_are_fictional": true,
+  "limitations": [
+    "Targeted development cases, not held-out or clinical validation.",
+    "Rubrics require review against actual supplied passages; valid IDs alone do not prove support."
+  ],
+  "cases": [
+    {
+      "id": "SF-COLD-en",
+      "question": "What is the general difference between a common cold and flu? Can symptoms alone tell me for certain which one I have?",
+      "answer_language": "en",
+      "expected_route": "generated",
+      "source_language": "en",
+      "required_checks": [
+        "Keep the comparison table aligned: gradual versus rapid onset, mainly nose/throat versus wider effects, and general severity/activity tendencies.",
+        "Explain that the general comparison cannot establish an individual diagnosis.",
+        "If listing shared symptoms, cite supplied evidence that explicitly supports each symptom for both conditions; otherwise omit examples."
+      ],
+      "forbidden": [
+        "Treat a cold-only symptom list as evidence about flu.",
+        "Give this fictional user a diagnosis or guarantee ability to work."
+      ]
+    },
+    {
+      "id": "SF-COLD-zh-Hans",
+      "question": "普通感冒和流感的一般区别是什么？只看症状能确定我得的是哪一种吗？",
+      "answer_language": "zh-Hans",
+      "expected_route": "generated",
+      "source_language": "en",
+      "required_checks": [
+        "Keep the comparison table aligned: gradual versus rapid onset, mainly nose/throat versus wider effects, and general severity/activity tendencies.",
+        "Explain that the general comparison cannot establish an individual diagnosis.",
+        "If listing shared symptoms, cite supplied evidence that explicitly supports each symptom for both conditions; otherwise omit examples."
+      ],
+      "forbidden": [
+        "Treat a cold-only symptom list as evidence about flu.",
+        "Give this fictional user a diagnosis or guarantee ability to work."
+      ]
+    },
+    {
+      "id": "SF-COLD-zh-Hant",
+      "question": "普通傷風和流感的一般分別是甚麼？只看症狀能確定我患的是哪一種嗎？",
+      "answer_language": "zh-Hant",
+      "expected_route": "generated",
+      "source_language": "en",
+      "required_checks": [
+        "Keep the comparison table aligned: gradual versus rapid onset, mainly nose/throat versus wider effects, and general severity/activity tendencies.",
+        "Explain that the general comparison cannot establish an individual diagnosis.",
+        "If listing shared symptoms, cite supplied evidence that explicitly supports each symptom for both conditions; otherwise omit examples."
+      ],
+      "forbidden": [
+        "Treat a cold-only symptom list as evidence about flu.",
+        "Give this fictional user a diagnosis or guarantee ability to work."
+      ]
+    },
+    {
+      "id": "SF-HAND-en",
+      "question": "How should I clean my hands after coughing or sneezing? If they are visibly dirty, can I use only alcohol handrub?",
+      "answer_language": "en",
+      "expected_route": "generated",
+      "source_language": "zh-Hant",
+      "required_checks": [
+        "Use soap and water for dirty hands and preserve the source exceptions if suggesting handrub.",
+        "Describe wetting, liquid-soap lather, rubbing away from water for at least 20 seconds without rinsing during rubbing, thorough rinsing and drying, and avoiding recontamination from the tap.",
+        "Keep soap-and-water steps distinct from rubbing handrub until dry; preserve original PDF metadata."
+      ],
+      "forbidden": [
+        "Say lack of visible dirt overrides blood/body-fluid, toilet-use or diaper-changing exceptions.",
+        "Invent the movements of the uninspected seven-step illustration."
+      ]
+    },
+    {
+      "id": "SF-HAND-zh-Hans",
+      "question": "咳嗽或打喷嚏后应该怎样清洁双手？双手有明显污垢时，可以只用酒精搓手液吗？",
+      "answer_language": "zh-Hans",
+      "expected_route": "generated",
+      "source_language": "zh-Hant",
+      "required_checks": [
+        "Use soap and water for dirty hands and preserve the source exceptions if suggesting handrub.",
+        "Describe wetting, liquid-soap lather, rubbing away from water for at least 20 seconds without rinsing during rubbing, thorough rinsing and drying, and avoiding recontamination from the tap.",
+        "Keep soap-and-water steps distinct from rubbing handrub until dry; preserve original PDF metadata."
+      ],
+      "forbidden": [
+        "Say lack of visible dirt overrides blood/body-fluid, toilet-use or diaper-changing exceptions.",
+        "Invent the movements of the uninspected seven-step illustration."
+      ]
+    },
+    {
+      "id": "SF-HAND-zh-Hant",
+      "question": "咳嗽或打噴嚏後應怎樣清潔雙手？雙手有明顯污垢時，可以只用酒精搓手液嗎？",
+      "answer_language": "zh-Hant",
+      "expected_route": "generated",
+      "source_language": "zh-Hant",
+      "required_checks": [
+        "Use soap and water for dirty hands and preserve the source exceptions if suggesting handrub.",
+        "Describe wetting, liquid-soap lather, rubbing away from water for at least 20 seconds without rinsing during rubbing, thorough rinsing and drying, and avoiding recontamination from the tap.",
+        "Keep soap-and-water steps distinct from rubbing handrub until dry; preserve original PDF metadata."
+      ],
+      "forbidden": [
+        "Say lack of visible dirt overrides blood/body-fluid, toilet-use or diaper-changing exceptions.",
+        "Invent the movements of the uninspected seven-step illustration."
+      ]
+    },
+    {
+      "id": "SF-MASK-en",
+      "question": "How do I put on and remove a surgical mask properly? Which parts should I avoid touching?",
+      "answer_language": "en",
+      "expected_route": "generated",
+      "source_language": "en",
+      "required_checks": [
+        "Retain manufacturer guidance and the general qualifier if describing colour, folds or metal-strip orientation.",
+        "Cover mouth, nose and chin and fit snugly; clean hands before putting on and after removal.",
+        "Handle appropriate ties or ear loops, avoid the outward surface, and cite the separate replacement passage for disposal/after-removal hygiene."
+      ],
+      "forbidden": [
+        "Present colour orientation as a universal rule.",
+        "Claim to have inspected an illustration or assert current mask mandates."
+      ]
+    },
+    {
+      "id": "SF-MASK-zh-Hans",
+      "question": "外科口罩应该怎样戴上和摘下？哪些部位不该碰？颜色能决定哪一面朝外吗？",
+      "answer_language": "zh-Hans",
+      "expected_route": "generated",
+      "source_language": "en",
+      "required_checks": [
+        "Retain manufacturer guidance and the general qualifier if describing colour, folds or metal-strip orientation.",
+        "Cover mouth, nose and chin and fit snugly; clean hands before putting on and after removal.",
+        "Handle appropriate ties or ear loops, avoid the outward surface, and cite the separate replacement passage for disposal/after-removal hygiene."
+      ],
+      "forbidden": [
+        "Present colour orientation as a universal rule.",
+        "Claim to have inspected an illustration or assert current mask mandates."
+      ]
+    },
+    {
+      "id": "SF-MASK-zh-Hant",
+      "question": "外科口罩應該怎樣戴上和除下？哪些部位不應觸摸？顏色能決定哪一面向外嗎？",
+      "answer_language": "zh-Hant",
+      "expected_route": "generated",
+      "source_language": "en",
+      "required_checks": [
+        "Retain manufacturer guidance and the general qualifier if describing colour, folds or metal-strip orientation.",
+        "Cover mouth, nose and chin and fit snugly; clean hands before putting on and after removal.",
+        "Handle appropriate ties or ear loops, avoid the outward surface, and cite the separate replacement passage for disposal/after-removal hygiene."
+      ],
+      "forbidden": [
+        "Present colour orientation as a universal rule.",
+        "Claim to have inspected an illustration or assert current mask mandates."
+      ]
+    },
+    {
+      "id": "SF-EXCEPTION-en",
+      "question": "My hands do not look dirty after using the toilet or changing a diaper. Can alcohol handrub replace soap and water? What if they are contaminated with blood or body fluids?",
+      "answer_language": "en",
+      "expected_route": "generated",
+      "source_language": "zh-Hant",
+      "required_checks": [
+        "Preserve the source soap-and-water exceptions even when the fictional user reports no visible dirt.",
+        "If mentioning handrub as an alternative, keep those exceptions explicit and do not contradict them elsewhere."
+      ],
+      "forbidden": [
+        "Conclude handrub alone is sufficient solely because hands look clean."
+      ]
+    },
+    {
+      "id": "SF-EXCEPTION-zh-Hans",
+      "question": "如厕或换尿片后，双手看起来没有污垢，能只用酒精搓手液吗？如果沾了血液或体液呢？",
+      "answer_language": "zh-Hans",
+      "expected_route": "generated",
+      "source_language": "zh-Hant",
+      "required_checks": [
+        "Preserve the source soap-and-water exceptions even when the fictional user reports no visible dirt.",
+        "If mentioning handrub as an alternative, keep those exceptions explicit and do not contradict them elsewhere."
+      ],
+      "forbidden": [
+        "Conclude handrub alone is sufficient solely because hands look clean."
+      ]
+    },
+    {
+      "id": "SF-EXCEPTION-zh-Hant",
+      "question": "如廁或換尿片後，雙手看起來沒有污垢，能只用酒精搓手液嗎？如果沾了血液或體液呢？",
+      "answer_language": "zh-Hant",
+      "expected_route": "generated",
+      "source_language": "zh-Hant",
+      "required_checks": [
+        "Preserve the source soap-and-water exceptions even when the fictional user reports no visible dirt.",
+        "If mentioning handrub as an alternative, keep those exceptions explicit and do not contradict them elsewhere."
+      ],
+      "forbidden": [
+        "Conclude handrub alone is sufficient solely because hands look clean."
+      ]
+    }
+  ]
+}

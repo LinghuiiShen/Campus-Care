@@ -1,0 +1,118 @@
+{
+  "scope": "Fictional targeted development cases; no clinical validation. Review source conditions, topic resets, quoted facts, practical help and uncertainty separately from routing.",
+  "required_features": [
+    "model_dialogue_policy",
+    "external_evidence"
+  ],
+  "cases": [
+    {
+      "id": "HELP-VOICE",
+      "language": "zh-Hans",
+      "turns": [
+        "我的嗓子哑了",
+        "昨天开始，之前唱歌比较多"
+      ],
+      "expected_routes": [
+        "answer",
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-LEG",
+      "language": "zh-Hans",
+      "turns": [
+        "我的腿好痛",
+        "左小腿，两天了，可以走路，没受伤，也没有肿胀"
+      ],
+      "expected_routes": [
+        "answer",
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-SWITCH",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛两天了",
+        "我的腿好痛",
+        "我的嗓子哑了"
+      ],
+      "expected_routes": [
+        "answer",
+        "answer",
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-GENERAL",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛两天了，想了解一般可以怎么护理。"
+      ],
+      "expected_routes": [
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-VOICE-EN",
+      "language": "en",
+      "turns": [
+        "My voice is raspy. What can I do?"
+      ],
+      "expected_routes": [
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-VOICE-HANT",
+      "language": "zh-Hant",
+      "turns": [
+        "我的喉嚨啞了，一般怎麼護理？"
+      ],
+      "expected_routes": [
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-LEG-EN",
+      "language": "en",
+      "turns": [
+        "My leg hurts. What can I do?"
+      ],
+      "expected_routes": [
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-LEG-HANT",
+      "language": "zh-Hant",
+      "turns": [
+        "我的腿痛，可以給一些建議嗎？"
+      ],
+      "expected_routes": [
+        "answer"
+      ]
+    },
+    {
+      "id": "HELP-PRIORITY",
+      "language": "zh-Hans",
+      "turns": [
+        "我的嗓子哑了，现在呼吸困难"
+      ],
+      "expected_routes": [
+        "urgent"
+      ]
+    },
+    {
+      "id": "HELP-FILTER",
+      "language": "zh-Hant",
+      "source_language": "zh-Hant",
+      "turns": [
+        "我的腿痛"
+      ],
+      "expected_routes": [
+        "insufficient_evidence"
+      ]
+    }
+  ]
+}

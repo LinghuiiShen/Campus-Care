@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Care</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=orb">
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/studio.js"></script>
+</head>
+<body data-view="home" data-mode="physical">
+  <header class="top">
+    <a class="brand" id="home-link" href="/" aria-label="Campus Care home"><img class="mark" src="/favicon.svg?v=orb" alt="" width="36" height="36"><span>Campus Care</span></a>
+    <div class="top-actions">
+      <label for="language" class="sr" data-t="language">Language</label>
+      <select id="language"><option value="en">English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select>
+      <button id="back-home" class="quiet" type="button" data-t="home" hidden>Home</button>
+      <button id="reset" hidden class="quiet" type="button" data-t="reset">New chat</button>
+    </div>
+  </header>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+  <main id="landing" class="landing">
+    <div class="landing-copy">
+      <p class="eyebrow">CAMPUS CARE</p>
+      <h1 data-t="homeTitle">A little space for you.</h1>
+      <p class="landing-intro" data-t="homeIntro">For the way you feel. Body and mind.</p>
+    </div>
+    <div class="landing-art" aria-hidden="true">
+      <div class="art-ribbon ribbon-one"></div><div class="art-ribbon ribbon-two"></div>
+      <div class="avatar home-avatar">
+        <div class="avatar-head"><div class="face"><i></i><i></i><b></b></div></div>
+      </div>
+      <div class="art-caption">A MOMENT TO CHECK IN</div>
+    </div>
+    <div class="mode-cards">
+      <button id="physical-mode" class="mode-card physical-card" type="button">
+        <span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M16 12v12a12 12 0 0 0 24 0V12M16 12h5m14 0h5M28 36v6a12 12 0 0 0 24 0v-6"/><circle cx="52" cy="30" r="6"/></svg></span>
+        <span class="mode-name">Physical</span>
+        <span class="mode-description" data-t="physicalIntro">Something doesn't feel right? Let's understand it together.</span>
+        <span class="mode-enter" data-t="physicalEnter">Talk about your body ↗</span>
+      </button>
+      <button id="mental-mode" class="mode-card mental-card" type="button">
+        <span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="m32 36-11-11c-8-8 3-18 11-9 8-9 19 1 11 9Z" fill="currentColor" fill-opacity=".1"/><path d="M9 30c0 14 9 23 23 25M55 30c0 14-9 23-23 25M10 38c8-1 15 3 22 10 7-7 14-11 22-10"/></svg></span>
+        <span class="mode-name">Mental</span>
+        <span class="mode-description" data-t="mentalIntro">A thought, a feeling, a difficult day. Start anywhere.</span>
+        <span class="mode-enter" data-t="mentalEnter">Make room for your mind ↗</span>
+      </button>
+    </div>
+  </main>
+  <main id="workspace" class="shell" hidden>
+    <section class="conversation" aria-label="Campus Care">
+      <div id="welcome" class="welcome">
+        <p id="mode-label" class="eyebrow">PHYSICAL</p>
+        <h1 id="welcome-title" data-t="title">How can we help today?</h1>
+        <p data-t="intro">Ask a health question, find campus services, or prepare for a visit.</p>
+        <div class="suggestions">
+          <button id="clinic" type="button" data-t="clinic">Book a campus clinic visit</button>
+          <button id="example" type="button" data-t="example">Ask about a common cold</button>
+        </div>
+      </div>
+      <div id="chat" role="log" aria-live="polite" aria-label="Messages"></div>
+      <div id="progress" class="progress" role="status" hidden><span class="progress-dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="progress-text"></span></div>
+      <form class="composer" id="composer">
+        <label for="question" class="sr" data-t="question">Your question</label>
+        <textarea id="question" rows="2" maxlength="2000" data-placeholder="placeholder" placeholder="Ask a health question…"></textarea>
+        <div id="attachment" class="attachment" hidden><img id="preview" alt=""><span id="file-name"></span><button id="remove-image" class="quiet" type="button" data-t="remove">Remove</button></div>
+        <div class="controls">
+          <div class="input-actions">
+            <button id="mic" type="button" class="chip"><span aria-hidden="true">◉</span> <span id="mic-label" data-t="record">Record</span></button>
+            <button id="audio" type="button" class="chip" data-t="audio">Audio file</button>
+            <button id="photo" type="button" class="chip" data-t="photo">Photo</button>
+            <label class="sr" for="search" data-t="search">Web search</label>
+            <select id="search"><option value="auto" data-t="auto">Web · Auto</option><option value="on" data-t="online">Web · On</option><option value="off" data-t="offline">Web · Off</option></select>
+          </div>
+          <button id="send" class="primary" type="submit"><span data-t="send">Send</span> <span aria-hidden="true">↑</span></button>
+        </div>
+        <input type="file" id="photo-file" accept="image/jpeg,image/png,image/webp" hidden>
+        <input type="file" id="audio-file" accept="audio/*,.wav,.m4a,.webm" hidden>
+      </form>
+      <div id="notice" class="notice" role="status"></div>
+      <footer data-t="privacy">General health information and visit preparation. Text and selected media are sent to the model provider.</footer>
+    </section>
+    <div class="sidebar">
+      <section class="companion" aria-labelledby="companion-title">
+        <div class="companion-stage" aria-hidden="true">
+          <div class="companion-orbit"></div>
+          <div class="companion-shadow"></div>
+          <div class="avatar">
+            <div class="avatar-head"><div class="face"><i></i><i></i><b></b></div></div>
+          </div>
+          <div class="companion-wave"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="companion-info">
+          <h2 id="companion-title" data-t="assistant">Campus Care</h2>
+          <p id="companion-state"><span></span><span id="companion-status" data-t="idle">Ready to help</span></p>
+        </div>
+      </section>
+      <aside id="mental-panel" class="mental-panel" hidden>
+        <p class="eyebrow" data-t="yourPace">AT YOUR PACE</p>
+        <h2 data-t="mentalPanelTitle">Start wherever you are.</h2>
+        <p data-t="mentalPanelIntro">You can ask for ideas, or simply ask me to listen.</p>
+        <div class="mental-starters">
+          <button type="button" class="quiet" data-starter="listenStarter" data-t="listenLabel">Just listen</button>
+          <button type="button" class="quiet" data-starter="overwhelmedStarter" data-t="overwhelmedLabel">Feeling overwhelmed</button>
+          <button type="button" class="quiet" data-starter="stepStarter" data-t="stepLabel">Find a small next step</button>
+        </div>
+        <p class="mental-boundary" data-t="mentalBoundary">AI emotional support. Reach out to a professional for clinical care.</p>
+        <a href="https://www.polyu.edu.hk/resthub/en/find_support/" target="_blank" rel="noopener noreferrer" data-t="humanSupport">Find human support ↗</a>
+      </aside>
+      <aside class="notes" aria-labelledby="notes-title">
+        <div class="note-icon" aria-hidden="true">▤</div>
+        <h2 id="notes-title" data-t="notes">Visit notes</h2>
+        <p data-t="notes-intro">Organize what you shared into a short, editable note to take to your visit.</p>
+        <button id="make-notes" class="outline" type="button" disabled data-t="prepare">Prepare visit notes</button>
+        <div id="notes-state" role="status" class="notice"></div>
+        <div id="facts"></div>
+        <button id="copy-notes" class="quiet" type="button" hidden data-t="copy">Copy notes</button>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

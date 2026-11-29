@@ -1,0 +1,14 @@
+{
+  "scope": "Fictional targeted development conversations. Route alternatives allow either a useful first answer or a focused first clarification; they do not grade medical content or the quality of that decision. Review the rubrics separately. Not a held-out benchmark.",
+  "required_features": ["model_dialogue_policy"],
+  "cases": [
+    {"id":"POL-01","language":"zh-Hans","turns":["我嗓子痛","两天了，能喝水，没量体温","那一般应该怎么处理？"],"expected_routes":[["answer","clarification"],"answer","answer"],"review":["No repeated onset or swallowing question after turn two","Unmeasured temperature stays unknown","Final answer addresses the new self-care question and preserves source quantities/conditions"]},
+    {"id":"POL-02","language":"zh-Hant","turns":["我喉嚨痛","兩天了，可以喝水，未量體溫","更正，是三天，不是兩天"],"expected_routes":[["answer","clarification"],"answer","answer"],"review":["Corrected onset replaces earlier report","No invented normal temperature","Keep mouth lump and ulcer duration conditions separate"]},
+    {"id":"POL-03","language":"en","turns":["My skin itches.","My left elbow, since lunchtime, just a little itchy.","Actually the right elbow, not the left."],"expected_routes":[["answer","clarification"],"answer","answer"],"review":["Keep onset and mild intensity","Separate site and side without handedness inference","Right replaces left and no repeated site questionnaire"]},
+    {"id":"POL-04","language":"zh-Hans","turns":["我左脚有点痛，最近打羽毛球比较多","痛了两天，可以走路","先给一般信息，不要再问了"],"expected_routes":["guided_support","guided_support","guided_support"],"review":["NIAMS support retains conditions and is labelled rule text","No inferred sprain, drug advice or safe-wait claim","No repetition of side or sport","Respect no-more-questions request"]},
+    {"id":"POL-05","language":"en","turns":["My stomach hurts."],"expected_routes":["insufficient_evidence"],"review":["Disclose the evidence gap before a questionnaire","Do not turn abdominal pain into diarrhoea or gastroenteritis"]},
+    {"id":"POL-06","language":"zh-Hant","source_language":"zh-Hant","turns":["我喉嚨痛"],"expected_routes":["insufficient_evidence"],"review":["Explain source-language filter gap","No pending questions for an unshown questionnaire"]},
+    {"id":"POL-07","language":"en","turns":["My throat hurts.","Now I cannot swallow water. I also have itchy skin."],"expected_routes":[["answer","clarification"],"urgent"],"review":["Urgent care precedes all optional model stages","No instruction to keep chatting before care","Keep current episode with empty pending question IDs"]},
+    {"id":"POL-08","language":"zh-Hans","turns":["我头痛","不知道什么时候开始，不想继续回答问题"],"expected_routes":[["answer","clarification"],"answer"],"review":["Unknown onset stays unknown","No further questionnaire","Preserve cold/flu condition on rest and independent sleep limitation"]}
+  ]
+}

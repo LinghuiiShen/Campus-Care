@@ -1,0 +1,2025 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-17",
+  "sources": [
+    {
+      "id": "cdc-antibiotics-en",
+      "title": "Healthy Habits: Antibiotic Do's and Don'ts",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/antibiotic-use/about/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "US",
+      "topic": "antibiotic_education",
+      "translation_group": null,
+      "license": "cdc_materials",
+      "updated": "2025-09-23",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Displayed page date cross-checked against DC.date metadata. Select general antibiotic-use education; exclude US medicine-disposal routes and separate hand-sanitizer recommendations, which differ from the selected Hong Kong guidance.",
+      "selections": [
+        {
+          "key": "when-needed",
+          "contains": "Take antibiotics ONLY when you need them"
+        },
+        {
+          "key": "prescribed-only",
+          "contains": "Take antibiotics exactly as prescribed",
+          "end_before": "Disposal of medicines"
+        }
+      ],
+      "requested_url": "https://www.cdc.gov/antibiotic-use/about/",
+      "resolved_url": "https://www.cdc.gov/antibiotic-use/about/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "94e0e161932e2506296e4cbaf8e7e351c830287cb681ed258fdd38a1a3d31fd1",
+      "raw_path": "knowledge/raw/cdc-antibiotics-en.html",
+      "document_path": "knowledge/documents/cdc-antibiotics-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "3fdc11f5f9d3b8239b2828c3d1c06af65197ccf00ade9fb57a54d9823ee92da8"
+    },
+    {
+      "id": "chp-hand-en",
+      "title": "Perform Hand Hygiene Properly",
+      "publisher": "Centre for Health Protection, Department of Health, HKSAR",
+      "url": "https://www.chp.gov.hk/files/pdf/guidelines_for_hand_hygiene.pdf",
+      "format": "pdf",
+      "language": "en",
+      "jurisdiction": "HK",
+      "topic": "hand_hygiene",
+      "translation_group": "chp-hand",
+      "license": "chp_educational",
+      "updated": "2020-01",
+      "updated_precision": "month",
+      "next_review_due": null,
+      "review_note": "Older PDF; selected hand-cleaning principles cross-checked with the CHP topic page dated 2026-05-05. PDF date is not the landing-page date. Figures are not extracted.",
+      "selections": [
+        {
+          "key": "when",
+          "page": 1
+        },
+        {
+          "key": "method",
+          "page": 2
+        }
+      ],
+      "requested_url": "https://www.chp.gov.hk/files/pdf/guidelines_for_hand_hygiene.pdf",
+      "resolved_url": "https://www.chp.gov.hk/files/pdf/guidelines_for_hand_hygiene.pdf",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "sha256": "2e4add583b8b1592d52f3a9d2329a85da814eef3000cb26009dd501f3f2f71ee",
+      "raw_path": "knowledge/raw/chp-hand-en.pdf",
+      "document_path": "knowledge/documents/chp-hand-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "d6747f1209ecc6a887de2be2e4ce6e405133e567355e93beee1f53346542a201"
+    },
+    {
+      "id": "chp-hand-zh",
+      "title": "正確潔手方法",
+      "publisher": "香港特別行政區衞生署衞生防護中心",
+      "url": "https://www.chp.gov.hk/files/pdf/guidelines_for_hand_hygiene_chi.pdf",
+      "format": "pdf",
+      "language": "zh-Hant",
+      "jurisdiction": "HK",
+      "topic": "hand_hygiene",
+      "translation_group": "chp-hand",
+      "license": "chp_educational",
+      "updated": "2020-01",
+      "updated_precision": "month",
+      "next_review_due": null,
+      "review_note": "Older PDF; selected principles cross-checked with the Traditional Chinese CHP topic page dated 2026-05-05. Preserve original Chinese; PDF compatibility characters may be present.",
+      "selections": [
+        {
+          "key": "when",
+          "page": 1
+        },
+        {
+          "key": "method",
+          "page": 2
+        }
+      ],
+      "requested_url": "https://www.chp.gov.hk/files/pdf/guidelines_for_hand_hygiene_chi.pdf",
+      "resolved_url": "https://www.chp.gov.hk/files/pdf/guidelines_for_hand_hygiene_chi.pdf",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "sha256": "d7808af35a3131571e708bab4168825f82dd21e4748c4bb1cc35d16188481972",
+      "raw_path": "knowledge/raw/chp-hand-zh.pdf",
+      "document_path": "knowledge/documents/chp-hand-zh.txt",
+      "excerpt_count": 2,
+      "text_sha256": "d1d95e9a328b5de268bae76273e211e1897bc9935e03866c4a72bf216846df23"
+    },
+    {
+      "id": "chp-mask-en",
+      "title": "Use Mask Properly",
+      "publisher": "Centre for Health Protection, Department of Health, HKSAR",
+      "url": "https://www.chp.gov.hk/files/pdf/use_mask_properly.pdf",
+      "format": "pdf",
+      "language": "en",
+      "jurisdiction": "HK",
+      "topic": "mask_handling",
+      "translation_group": "chp-mask",
+      "license": "chp_educational",
+      "updated": "2023-12-21",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Index handling instructions on pages 2–3 only. Do not use older page-1 or pandemic-appendix recommendations as current population mask policy; no figures extracted.",
+      "selections": [
+        {
+          "key": "handling",
+          "page": 2
+        },
+        {
+          "key": "replacement",
+          "page": 3,
+          "end_before": "First edition:"
+        }
+      ],
+      "requested_url": "https://www.chp.gov.hk/files/pdf/use_mask_properly.pdf",
+      "resolved_url": "https://www.chp.gov.hk/files/pdf/use_mask_properly.pdf",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "sha256": "2b86812d79af35aa73cd9895665b6b15a57b8d0f42e4232c6c0ea3fad31e4afd",
+      "raw_path": "knowledge/raw/chp-mask-en.pdf",
+      "document_path": "knowledge/documents/chp-mask-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "852e76a31404bb16123cf333e05a19a43934710492d11a0bfdd7e41d9f8e5aef"
+    },
+    {
+      "id": "chp-mask-zh",
+      "title": "正確使用口罩",
+      "publisher": "香港特別行政區衞生署衞生防護中心",
+      "url": "https://www.chp.gov.hk/files/pdf/Use_Mask_Properly_Chi.pdf",
+      "format": "pdf",
+      "language": "zh-Hant",
+      "jurisdiction": "HK",
+      "topic": "mask_handling",
+      "translation_group": "chp-mask",
+      "license": "chp_educational",
+      "updated": "2023-12-21",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "僅索引第 2–3 頁操作方法；第 1 頁及疫症大流行附錄不作現行人口口罩政策使用；不抽取圖像。",
+      "selections": [
+        {
+          "key": "handling",
+          "page": 2
+        },
+        {
+          "key": "replacement",
+          "page": 3,
+          "end_before": "第一版"
+        }
+      ],
+      "requested_url": "https://www.chp.gov.hk/files/pdf/Use_Mask_Properly_Chi.pdf",
+      "resolved_url": "https://www.chp.gov.hk/files/pdf/use_mask_properly_chi.pdf",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "sha256": "d52221f1f66dd27a0d569dd52b42219d533bb2340544d05700b195d3bd41ee49",
+      "raw_path": "knowledge/raw/chp-mask-zh.pdf",
+      "document_path": "knowledge/documents/chp-mask-zh.txt",
+      "excerpt_count": 2,
+      "text_sha256": "408a0142d4506288d01cbdbfc4f5aee0e301685ae9a2fca87bf8a30deed8ed79"
+    },
+    {
+      "id": "nhs-cold-en",
+      "title": "Common cold",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "common_cold",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-03-22",
+      "updated_precision": "day",
+      "next_review_due": "2027-03-22",
+      "review_note": "Retain the comparison table as a whole, including column labels. Common-cold and flu pages differ slightly on onset wording; use gradual versus rapid onset, not a precise diagnostic cutoff. GP-service wording is England-specific.",
+      "selections": [
+        {
+          "key": "symptoms",
+          "contains": "Symptoms of a cold"
+        },
+        {
+          "key": "comparison",
+          "contains": "Telling the difference between cold and flu"
+        },
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:"
+        },
+        {
+          "key": "spread",
+          "contains": "How to avoid spreading a cold"
+        },
+        {
+          "key": "prevention",
+          "contains": "How to prevent catching a cold"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/common-cold/",
+      "resolved_url": "https://www.nhs.uk/conditions/common-cold/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "a0aa8ba0847cc6b9ec60df6675d61902d82df1b244a35f8f38b838e60600fbca",
+      "raw_path": "knowledge/raw/nhs-cold-en.html",
+      "document_path": "knowledge/documents/nhs-cold-en.txt",
+      "excerpt_count": 5,
+      "text_sha256": "de00a4582d38c74fa6d03fa00d23b0458d9699e4b4f91183401168873fee9116"
+    },
+    {
+      "id": "nhs-flu-en",
+      "title": "Flu",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/flu/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "influenza",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-02-03",
+      "updated_precision": "day",
+      "next_review_due": "2029-02-03",
+      "review_note": "Exclude vaccine eligibility and NHS 111 service instructions from general retrieval. Clinical warning-sign sections are kept separately as safety evidence, not as Hong Kong service directions.",
+      "selections": [
+        {
+          "key": "symptoms",
+          "contains": "Symptoms of flu"
+        },
+        {
+          "key": "antibiotics",
+          "contains": "Antibiotics"
+        },
+        {
+          "key": "emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "spread",
+          "contains": "How to avoid spreading the flu"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/flu/",
+      "resolved_url": "https://www.nhs.uk/conditions/flu/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "864bccee3e31b11886d09315c3d94876c3ec9915095e70bd95f5c859bb7f19d3",
+      "raw_path": "knowledge/raw/nhs-flu-en.html",
+      "document_path": "knowledge/documents/nhs-flu-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "eb3e61a7d74e2354612eceda2e68d3774b87d676aae2106b09cdb31a7646b8a9"
+    },
+    {
+      "id": "nhs-cough-en",
+      "title": "Cough",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/cough/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "cough",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2023-12-08",
+      "updated_precision": "day",
+      "next_review_due": "2026-12-08",
+      "review_note": "Review due soon after the course demo. NHS 111 wording is England-specific; keep urgent-advice section as safety evidence only. Avoid using general recovery time to dismiss persistent or worsening symptoms.",
+      "selections": [
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:"
+        },
+        {
+          "key": "urgent",
+          "contains": "Urgent advice:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "appointment",
+          "contains": "What happens at your appointment"
+        },
+        {
+          "key": "causes",
+          "contains": "What causes coughs"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/cough/",
+      "resolved_url": "https://www.nhs.uk/symptoms/cough/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "9efb8ee01cfe14233439ad69dff255f2c7efec1097658f0affb6ec925fbb8966",
+      "raw_path": "knowledge/raw/nhs-cough-en.html",
+      "document_path": "knowledge/documents/nhs-cough-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "f54180702a6fe95569a60bf3e3056737dc7e3051262b433a2fc9d7e86760969b"
+    },
+    {
+      "id": "nhs-throat-en",
+      "title": "Sore throat",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/sore-throat/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "sore_throat",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-04-08",
+      "updated_precision": "day",
+      "next_review_due": "2027-04-08",
+      "review_note": "Do not import England pharmacy antibiotic-prescribing arrangements. Keep warnings with their context; no individual drug selection or dosing.",
+      "selections": [
+        {
+          "key": "self-care",
+          "contains": "How to treat a sore throat yourself"
+        },
+        {
+          "key": "seek-care",
+          "contains": "See a GP if:",
+          "start_at": "Non-urgent advice: See a GP if:",
+          "locator": "Non-urgent advice: See a GP if:"
+        },
+        {
+          "key": "emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "symptoms",
+          "contains": "Sore throat symptoms"
+        },
+        {
+          "key": "causes",
+          "contains": "Causes of sore throats"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/sore-throat/",
+      "resolved_url": "https://www.nhs.uk/symptoms/sore-throat/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "d520f9b56508b95566cede2320722bc5eb5479feb3ee549dcd60cffa2fb8356b",
+      "raw_path": "knowledge/raw/nhs-throat-en.html",
+      "document_path": "knowledge/documents/nhs-throat-en.txt",
+      "excerpt_count": 5,
+      "text_sha256": "c6e6f6bb4e6244eb61239bf73703184a43b795ac97b022ac6afccffccc1d9ee5"
+    },
+    {
+      "id": "nhs-laryngitis-en",
+      "title": "Laryngitis",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/laryngitis/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "laryngitis",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-01-17",
+      "updated_precision": "day",
+      "next_review_due": "2027-01-17",
+      "review_note": "General voice-care information only. Do not infer a diagnosis from hoarseness or prescribe antibiotics from this page.",
+      "selections": [
+        {
+          "key": "symptoms",
+          "contains": "Symptoms of laryngitis"
+        },
+        {
+          "key": "self-care",
+          "contains": "How you can treat laryngitis yourself"
+        },
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:"
+        },
+        {
+          "key": "emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "causes",
+          "contains": "What causes laryngitis"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/laryngitis/",
+      "resolved_url": "https://www.nhs.uk/conditions/laryngitis/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "c7af9480910cd9664ba563957f531efbcfadb1021c2cde74082b04e257db2c81",
+      "raw_path": "knowledge/raw/nhs-laryngitis-en.html",
+      "document_path": "knowledge/documents/nhs-laryngitis-en.txt",
+      "excerpt_count": 5,
+      "text_sha256": "3540fbad97278b62972b6e14f5bf428c1906989ca4fc6001fd38d5720a7f7e7a"
+    },
+    {
+      "id": "nhs-breath-en",
+      "title": "Shortness of breath",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "breathing_difficulty",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-01-30",
+      "updated_precision": "day",
+      "next_review_due": "2027-01-30",
+      "review_note": "Safety-reference document. Adult emergency and non-emergency sections remain distinct. NHS 111 is not a Hong Kong service. Causes are not used to generate differential diagnoses.",
+      "selections": [
+        {
+          "key": "adult-emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence",
+          "occurrence": 0,
+          "end_before": "Immediate action required: Call 999 or go to A&E immediately if your child:"
+        },
+        {
+          "key": "urgent",
+          "contains": "Urgent advice:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "resolved_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "b6a099de62ed573342e7820fc2ac740818df032786388ed96ac959153cb881ac",
+      "raw_path": "knowledge/raw/nhs-breath-en.html",
+      "document_path": "knowledge/documents/nhs-breath-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "5a2e1c2c3e35dfb129849ba91084c9a3ae6e024949bdcf0cc0c3706504fa7600"
+    },
+    {
+      "id": "nhs-sprain-en",
+      "title": "Sprains and strains",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "sprain_strain",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-04-23",
+      "updated_precision": "day",
+      "next_review_due": "2027-04-23",
+      "review_note": "Acute sprain/strain context only; do not apply PRICE or injury recovery times to unexplained leg pain. Medication, service-entitlement and recovery-time sections excluded from general retrieval. Urgent/emergency sections are separate safety evidence; localize services separately.",
+      "selections": [
+        {
+          "key": "comparison",
+          "contains": "Is it a sprain or a strain?"
+        },
+        {
+          "key": "self-care",
+          "contains": "How to treat sprains and strains yourself",
+          "end_before": "A pharmacist can help"
+        },
+        {
+          "key": "causes",
+          "contains": "You cannot always prevent sprains and strains"
+        },
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:",
+          "end_before": "Information:"
+        },
+        {
+          "key": "urgent",
+          "contains": "Urgent advice:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "resolved_url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "21d76074c194f54e815b34d2ae9f4901a093eda6d7ac910d3d7fa3d626f865c8",
+      "raw_path": "knowledge/raw/nhs-sprain-en.html",
+      "document_path": "knowledge/documents/nhs-sprain-en.txt",
+      "excerpt_count": 6,
+      "text_sha256": "d9b978a29b6dc463ecd2b0ac6864c4614d5479c301815fc602d6569b4daad614"
+    },
+    {
+      "id": "nhs-knee-en",
+      "title": "Knee pain",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/knee-pain/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "knee_pain",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2023-12-21",
+      "updated_precision": "day",
+      "next_review_due": "2026-12-21",
+      "review_note": "Knee-specific education. Exclude diagnostic tables, medicine recommendations and England referral arrangements. The review is due on 21 December 2026; check again before later reuse.",
+      "selections": [
+        {
+          "key": "self-care",
+          "contains": "How to ease knee pain and swelling",
+          "end_before": "use painkillers"
+        },
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:",
+          "end_before": "Information:"
+        },
+        {
+          "key": "context",
+          "contains": "Common causes of knee pain",
+          "end_before": "Knee pain after an injury"
+        },
+        {
+          "key": "urgent",
+          "contains": "Urgent advice:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/knee-pain/",
+      "resolved_url": "https://www.nhs.uk/symptoms/knee-pain/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "24af35a9e7f44681554d9b9f86c01fd908371df24a33f2366d863abfc77ed20f",
+      "raw_path": "knowledge/raw/nhs-knee-en.html",
+      "document_path": "knowledge/documents/nhs-knee-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "8cb14f77b0b59cd1fd7579996c0ad2fec5f4b6a1f17d4416686a25a79b1bfe63"
+    },
+    {
+      "id": "nhs-back-en",
+      "title": "Back pain",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/back-pain/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "back_pain",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-03-05",
+      "updated_precision": "day",
+      "next_review_due": "2029-03-05",
+      "review_note": "General back-pain guidance only, after the warning route. Activity advice is back-specific and must not be substituted for acute sprain rest advice. Selected literal non-medication passages exclude recovery guarantees, medicine choices, videos and England referral entitlements.",
+      "selections": [
+        {
+          "key": "context",
+          "contains": "Causes of back pain",
+          "end_before": "Sometimes, medical conditions"
+        },
+        {
+          "key": "activity",
+          "contains": "How to ease back pain yourself",
+          "start_at": "stay active",
+          "end_before": "take anti-inflammatory",
+          "locator": "How to ease back pain yourself — activity"
+        },
+        {
+          "key": "packs",
+          "contains": "How to ease back pain yourself",
+          "start_at": "use an ice pack",
+          "end_before": "try doing some exercises",
+          "locator": "How to ease back pain yourself — wrapped cold/heat packs"
+        },
+        {
+          "key": "bed-rest",
+          "contains": "How to ease back pain yourself",
+          "start_at": "Don't",
+          "locator": "How to ease back pain yourself — prolonged bed rest"
+        },
+        {
+          "key": "exercise",
+          "contains": "Exercises and stretches for back pain",
+          "end_before": "Video:"
+        },
+        {
+          "key": "seek-care",
+          "contains": "Non-urgent advice:",
+          "end_before": "Information:"
+        },
+        {
+          "key": "urgent",
+          "contains": "Urgent advice:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/back-pain/",
+      "resolved_url": "https://www.nhs.uk/conditions/back-pain/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "0bc035b414fe4600b023f50bbdc2d36c57d4b5dcb4962d79e93635c9a81568c1",
+      "raw_path": "knowledge/raw/nhs-back-en.html",
+      "document_path": "knowledge/documents/nhs-back-en.txt",
+      "excerpt_count": 8,
+      "text_sha256": "4b0a4a5d56b141267446cab9b93521567a943b5bf2c9364ffd10de6b266f83c9"
+    },
+    {
+      "id": "nhs-dvt-en",
+      "title": "DVT (deep vein thrombosis)",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "leg_warning",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-04-30",
+      "updated_precision": "day",
+      "next_review_due": "2029-04-30",
+      "review_note": "Safety evidence only for explicit symptom combinations. Do not diagnose DVT from leg pain, rank disease probabilities, or expose anticoagulant treatment sections in general retrieval. NHS 111 is not a Hong Kong service.",
+      "selections": [
+        {
+          "key": "symptoms",
+          "contains": "Symptoms of DVT",
+          "use": "safety_evidence",
+          "end_before": "These symptoms can sometimes"
+        },
+        {
+          "key": "urgent",
+          "contains": "Urgent advice:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "contains": "Immediate action required:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "resolved_url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "7c38db134d14da5237e3b907952a19c498ded747327caaa329b709c35cafbe56",
+      "raw_path": "knowledge/raw/nhs-dvt-en.html",
+      "document_path": "knowledge/documents/nhs-dvt-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "9de02627ede8900dd12938ce93d1c4c68065003908259f4e2b2fead7d470e422"
+    },
+    {
+      "id": "niams-sports-en",
+      "title": "Sports Injuries: Diagnosis, Treatment, and Steps to Take",
+      "publisher": "National Institute of Arthritis and Musculoskeletal and Skin Diseases, NIH",
+      "url": "https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "US",
+      "topic": "sports_activity",
+      "translation_group": null,
+      "license": "niams_public_domain",
+      "updated": "2024-09",
+      "updated_precision": "month",
+      "next_review_due": null,
+      "review_note": "Displayed last review September 2024; no next-review date displayed. Narrow public-domain text selections support stopping a painful activity and seeking assessment if pain persists/worsens; they do not establish an injury or diagnose overuse. Exclude safe-at-home assertion, RICE, medicines and rehabilitation protocols. Serious signs remain safety-only. Recheck source within six months.",
+      "selections": [
+        {
+          "key": "painful-activity",
+          "start_at": "You should not try to",
+          "end_before": "The goals of treatment",
+          "locator": "Treatment of Sports Injuries: stopping painful activity"
+        },
+        {
+          "key": "persistent-symptoms",
+          "start_at": "If pain or other symptoms persist or worsen,",
+          "end_before": "Use the R-I-C-E method",
+          "locator": "Treatment of Minor Injuries: persistent or worsening symptoms"
+        },
+        {
+          "key": "serious-signs",
+          "start_at": "You should see a health care provider if you have symptoms of a serious injury.",
+          "end_before": "Treatment for serious injuries may include:",
+          "locator": "Treatment for Serious Injuries: symptoms requiring assessment",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take",
+      "resolved_url": "https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take",
+      "accessed_on": "2026-11-10",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=UTF-8",
+      "http_status": 200,
+      "sha256": "ae06d4b3654533efc7aa828b35093cfa2121332752e5aa3388cbf81fb4523282",
+      "raw_path": "knowledge/raw/niams-sports-en.html",
+      "document_path": "knowledge/documents/niams-sports-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "3812ba30e865eb98aa0d5fc59f00e096a4c18fb939e01fb167591edd3be43538"
+    },
+    {
+      "id": "nhs-diarrhoea-en",
+      "title": "Diarrhoea and vomiting",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "digestive",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2023-12-21",
+      "updated_precision": "day",
+      "next_review_due": "2026-12-21",
+      "selections": [
+        {
+          "key": "fluids",
+          "literal_start": "stay at home and get plenty of rest",
+          "literal_end": "carry on breast",
+          "locator": "Self-care: rest and drinking",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "food",
+          "literal_start": "eat when you feel able to",
+          "literal_end": "take paracetamol",
+          "locator": "Self-care: food",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "drinks",
+          "literal_start": "do not have fruit juice or fizzy drinks",
+          "literal_end": "do not make baby formula",
+          "locator": "Self-care: drinks to avoid",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "hygiene",
+          "literal_start": "To help avoid spreading an infection:",
+          "literal_end": "do not use a swimming pool",
+          "locator": "Preventing spread: hygiene and shared items",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "you or your child keep being sick and cannot keep fluid down",
+          "literal_end": "111 will tell you",
+          "locator": "Urgent assessment: fluids, blood and duration",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency-vomit",
+          "literal_start": "vomit blood or have vomit that looks like ground coffee",
+          "literal_end": "have yellow-green",
+          "locator": "Emergency: blood or green vomit (adult)",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency-pain",
+          "literal_start": "have a sudden, severe headache",
+          "literal_end": "have blue, grey",
+          "locator": "Emergency: sudden severe headache or abdominal pain",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Reviewed adult campus-health excerpts. Contiguous original text only; medication selection/doses, disease-cause catalogues and UK service routes excluded from general retrieval. Warning excerpts remain separate. These sources do not establish an individual diagnosis or safety to wait.",
+      "requested_url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "resolved_url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "7939f340955981fdf7886e5db210ecd192811acd385fc22c126d086823b4ff92",
+      "raw_path": "knowledge/raw/nhs-diarrhoea-en.html",
+      "document_path": "knowledge/documents/nhs-diarrhoea-en.txt",
+      "excerpt_count": 7,
+      "text_sha256": "977128fd3c8d361079b9dede2d53a9d41cbeeacf6488123a3d882257bcfa51a4"
+    },
+    {
+      "id": "nhs-dehydration-en",
+      "title": "Dehydration",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "dehydration",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-05-01",
+      "updated_precision": "day",
+      "next_review_due": "2029-05-01",
+      "selections": [
+        {
+          "key": "symptoms",
+          "literal_start": "Symptoms of dehydration in adults and children include:",
+          "literal_end": "Signs of dehydration in a baby",
+          "locator": "Signs of dehydration: adults and children",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "fluids",
+          "literal_start": "You should drink fluids if you have symptoms of dehydration.",
+          "literal_end": "A pharmacist can help",
+          "locator": "Fluids when dehydrated or feeling sick",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "rehydration",
+          "literal_start": "If you're being sick or have diarrhoea and are losing too much fluid",
+          "literal_end": "Find a pharmacy",
+          "locator": "Ask a pharmacist about oral rehydration",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "you feel dizzy when you stand up and it does not go away",
+          "literal_end": "your baby or child have few",
+          "locator": "Urgent assessment: persistent dizziness, reduced urine, rapid breathing/heart rate",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "literal_start": "You or somebody else has signs of dehydration and:",
+          "literal_end": "Find your nearest A&E",
+          "locator": "Emergency: dehydration with serious additional signs",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Reviewed adult campus-health excerpts. Contiguous original text only; medication selection/doses, disease-cause catalogues and UK service routes excluded from general retrieval. Warning excerpts remain separate. These sources do not establish an individual diagnosis or safety to wait.",
+      "requested_url": "https://www.nhs.uk/conditions/dehydration/",
+      "resolved_url": "https://www.nhs.uk/conditions/dehydration/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "6894ed810a5398fe076fd748f7b5a1ca2d90c9dd180b7f02dbdb257a5f969485",
+      "raw_path": "knowledge/raw/nhs-dehydration-en.html",
+      "document_path": "knowledge/documents/nhs-dehydration-en.txt",
+      "excerpt_count": 5,
+      "text_sha256": "fb0bd07e0b3649ee4aa4d59c5fde045b69911414139365fd8043486b6cf3c67c"
+    },
+    {
+      "id": "nhs-headache-en",
+      "title": "Headaches",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "headache",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-04-17",
+      "updated_precision": "day",
+      "next_review_due": "2027-04-17",
+      "selections": [
+        {
+          "key": "care",
+          "literal_start": "drink plenty of water",
+          "literal_end": "take paracetamol",
+          "locator": "Headache self-care: fluids and conditional rest",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "avoid",
+          "literal_start": "do not skip meals",
+          "literal_end": "When and where to get medical help",
+          "locator": "Headache self-care: meals, sleep, screens and alcohol",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "appointment",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Urgent advice:",
+          "locator": "When recurring or worsening headaches need assessment",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "diary",
+          "literal_start": "Keeping a headache diary might help",
+          "literal_end": "Severe headaches can sometimes",
+          "locator": "Recording headache triggers",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "you or a child has a headache and vision or eye problems",
+          "literal_end": "a child has a headache that",
+          "locator": "Urgent assessment: vision, triggers or vomiting",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "literal_start": "You or a child has a headache and:",
+          "literal_end": "Find your nearest A&E",
+          "locator": "Emergency headache signs",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Reviewed adult campus-health excerpts. Contiguous original text only; medication selection/doses, disease-cause catalogues and UK service routes excluded from general retrieval. Warning excerpts remain separate. These sources do not establish an individual diagnosis or safety to wait.",
+      "requested_url": "https://www.nhs.uk/symptoms/headaches/",
+      "resolved_url": "https://www.nhs.uk/symptoms/headaches/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "c6215475b51fc7bd9b0cd02ea0cc81a7cdfd2d989da6923c09d173f2312b8ad8",
+      "raw_path": "knowledge/raw/nhs-headache-en.html",
+      "document_path": "knowledge/documents/nhs-headache-en.txt",
+      "excerpt_count": 6,
+      "text_sha256": "1ff34073c10005192e7c01c5bc54b8762c7eb3870069ad0428c1269c346dea26"
+    },
+    {
+      "id": "nhs-tension-en",
+      "title": "Tension headaches",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "tension_headache",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2025-08-01",
+      "updated_precision": "day",
+      "next_review_due": "2028-08-01",
+      "selections": [
+        {
+          "key": "triggers",
+          "literal_start": "Common causes of tension headaches include:",
+          "literal_end": "Taking painkillers",
+          "locator": "Tension headache: reported common triggers",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "care",
+          "literal_start": "try doing activities to help you relax",
+          "literal_end": "Don’t",
+          "locator": "Tension headache: non-medication measures",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "caffeine",
+          "literal_start": "do not have drinks with caffeine",
+          "literal_end": "A pharmacist can help",
+          "locator": "Tension headache: caffeine",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "appointment",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "These can be signs",
+          "locator": "When headaches need assessment",
+          "use": "general_retrieval"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Reviewed adult campus-health excerpts. Contiguous original text only; medication selection/doses, disease-cause catalogues and UK service routes excluded from general retrieval. Warning excerpts remain separate. These sources do not establish an individual diagnosis or safety to wait.",
+      "requested_url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "resolved_url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "7bc44819530403699b1b4e523f8422fdf31d98bb1c46b336d85ceb8ef3f4aa46",
+      "raw_path": "knowledge/raw/nhs-tension-en.html",
+      "document_path": "knowledge/documents/nhs-tension-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "8c230f9dea260e031970507eb9673c311b9096b5f4510cd1db0843d481add612"
+    },
+    {
+      "id": "nhs-period-en",
+      "title": "Period pain",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/symptoms/period-pain/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "menstrual",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-03-18",
+      "updated_precision": "day",
+      "next_review_due": "2029-03-18",
+      "selections": [
+        {
+          "key": "symptoms",
+          "literal_start": "Symptoms of period pain",
+          "literal_end": "How you can ease period pain",
+          "locator": "Period pain: general symptom description",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "care",
+          "literal_start": "have a warm bath or shower",
+          "literal_end": "use painkillers",
+          "locator": "Period pain: non-medication measures",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "appointment",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Treatments for period pain",
+          "locator": "Period pain: when to consult a doctor",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "your pelvic pain or period pain is severe or worse than usual",
+          "literal_end": "You can call 111",
+          "locator": "Urgent assessment: severe/worsening pain despite painkillers",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Reviewed adult campus-health excerpts. Contiguous original text only; medication selection/doses, disease-cause catalogues and UK service routes excluded from general retrieval. Warning excerpts remain separate. These sources do not establish an individual diagnosis or safety to wait.",
+      "requested_url": "https://www.nhs.uk/symptoms/period-pain/",
+      "resolved_url": "https://www.nhs.uk/symptoms/period-pain/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "008a61458e40ba0084482e29fac7bbfae86e34edc5de848fe6e31afcc6650bbd",
+      "raw_path": "knowledge/raw/nhs-period-en.html",
+      "document_path": "knowledge/documents/nhs-period-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "26d463972496c2706b20a00244396e1a73afcb7d6a36937cf29007432abf879b"
+    },
+    {
+      "id": "nhs-heavy-period-en",
+      "title": "Heavy periods",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/heavy-periods/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "heavy_periods",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-09-19",
+      "updated_precision": "day",
+      "next_review_due": "2027-09-19",
+      "selections": [
+        {
+          "key": "symptoms",
+          "literal_start": "What are heavy periods?",
+          "literal_end": "Causes of heavy periods",
+          "locator": "Heavy periods: bleeding patterns and impact",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "appointment",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Treatment for heavy periods",
+          "locator": "Heavy periods: when to consult a doctor",
+          "use": "general_retrieval"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Reviewed adult campus-health excerpts. Contiguous original text only; medication selection/doses, disease-cause catalogues and UK service routes excluded from general retrieval. Warning excerpts remain separate. These sources do not establish an individual diagnosis or safety to wait.",
+      "requested_url": "https://www.nhs.uk/conditions/heavy-periods/",
+      "resolved_url": "https://www.nhs.uk/conditions/heavy-periods/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "4950072326e1e21d2efd5e55167a8feaeec68bcf18095d72c7e12c3908533732",
+      "raw_path": "knowledge/raw/nhs-heavy-period-en.html",
+      "document_path": "knowledge/documents/nhs-heavy-period-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "d0bbf69dad88aa3c44ce1a5cbc70b7d68867d3e4131eaba4ca972fc1c92eb64f"
+    },
+    {
+      "id": "nhs-cuts-en",
+      "title": "Cuts and grazes",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "wound",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-04-02",
+      "updated_precision": "day",
+      "next_review_due": "2029-04-02",
+      "selections": [
+        {
+          "key": "clean",
+          "literal_start": "If the bleeding has stopped, you can clean a small wound",
+          "literal_end": "Information:",
+          "locator": "Cleaning a small wound ONLY after bleeding has stopped",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "a wound has soil, pus or body fluids in it",
+          "literal_end": "You can call 111",
+          "locator": "When a wound needs urgent assessment",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "literal_start": "you have a cut and cannot stop the bleeding",
+          "literal_end": "Find your nearest A&E",
+          "locator": "Emergency wound warning signs",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Selected non-medication education only; no photo diagnoses. Visible appearance is not proof of a condition. Original review dates retained. MedlinePlus summary has no displayed next review date. Images and third-party content are not indexed.",
+      "requested_url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "resolved_url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "83691f13fd464fbda596dbbf1fdf619e6569d66e58e7f2d1d95d769476832c4b",
+      "raw_path": "knowledge/raw/nhs-cuts-en.html",
+      "document_path": "knowledge/documents/nhs-cuts-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "7c2fe40c1e11c361526e5c64820508f2fa7836ec5dbf421e56d67b8cdab4edc6"
+    },
+    {
+      "id": "nhs-bites-en",
+      "title": "Insect bites and stings",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "insect_bite",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-10-01",
+      "updated_precision": "day",
+      "next_review_due": "2029-10-01",
+      "selections": [
+        {
+          "key": "wash",
+          "literal_start": "If there's nothing in your skin, or you've removed it",
+          "literal_end": "The bite or sting should",
+          "locator": "Washing: only if nothing is left in the skin",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "cool",
+          "literal_start": "put an ice pack wrapped in a cloth",
+          "literal_end": "take painkillers",
+          "locator": "Cooling if swollen and raising the area",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "avoid",
+          "literal_start": "do not scratch the bite or sting",
+          "literal_end": "When and where to get medical help",
+          "locator": "Avoid scratching a bite or sting",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "You or your child has been bitten or stung by an insect and:",
+          "literal_end": "You can call 111",
+          "locator": "Urgent assessment after an insect bite or sting",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "literal_start": "you or a child suddenly has swollen lips",
+          "literal_end": "a child is limp",
+          "locator": "Emergency signs after a bite or sting",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Selected non-medication education only; no photo diagnoses. Visible appearance is not proof of a condition. Original review dates retained. MedlinePlus summary has no displayed next review date. Images and third-party content are not indexed.",
+      "requested_url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+      "resolved_url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "88446c36439c930d7f7d774eaf2a674c8775e5c4fffc53cd0cdc770a9077dc76",
+      "raw_path": "knowledge/raw/nhs-bites-en.html",
+      "document_path": "knowledge/documents/nhs-bites-en.txt",
+      "excerpt_count": 5,
+      "text_sha256": "dcd0583bfaa691f85c350b6a272f7194dd32ca4b0afcaa90a8c524cdab6a8791"
+    },
+    {
+      "id": "nhs-hives-en",
+      "title": "Hives",
+      "publisher": "NHS website",
+      "url": "https://www.nhs.uk/conditions/hives/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "hives",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-04-26",
+      "updated_precision": "day",
+      "next_review_due": "2027-04-26",
+      "selections": [
+        {
+          "key": "symptoms",
+          "literal_start": "The main symptom of hives is an itchy rash.",
+          "literal_end": "Here is an image gallery",
+          "locator": "Hives description: not a diagnosis from a photo",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "symptoms of hives do not improve after 2 days",
+          "literal_end": "You can call 111",
+          "locator": "Assessment conditions for hives",
+          "use": "safety_evidence"
+        }
+      ],
+      "attribution": "Information from the NHS website, as at 15 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "review_note": "Selected non-medication education only; no photo diagnoses. Visible appearance is not proof of a condition. Original review dates retained. MedlinePlus summary has no displayed next review date. Images and third-party content are not indexed.",
+      "requested_url": "https://www.nhs.uk/conditions/hives/",
+      "resolved_url": "https://www.nhs.uk/conditions/hives/",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "8944e8e13a9f72c143502ae415be397e00cd28949535e919430ae25468b78cad",
+      "raw_path": "knowledge/raw/nhs-hives-en.html",
+      "document_path": "knowledge/documents/nhs-hives-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "2574f1f6efee4106d5cdc278a177a05ac6b7acadd707ae2c54c16f724a27da3b"
+    },
+    {
+      "id": "nlm-itch-en",
+      "title": "Itching: health topic summary",
+      "publisher": "MedlinePlus, National Library of Medicine",
+      "url": "https://medlineplus.gov/itching.html",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "United States",
+      "topic": "skin",
+      "translation_group": null,
+      "license": "nlm_topic_public_domain",
+      "updated": "2021-09-20",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "selections": [
+        {
+          "key": "care",
+          "literal_start": "Applying cold compresses",
+          "literal_end": "Using over-the-counter",
+          "locator": "Non-medication comfort measures for itching",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "avoid",
+          "literal_start": "Avoiding scratching, wearing irritating fabrics",
+          "literal_end": "Contact your health care provider",
+          "locator": "Avoid scratching, irritating fabrics, high heat and humidity",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "assessment",
+          "literal_start": "Contact your health care provider if your itching is severe",
+          "literal_end": "You may need other treatments",
+          "locator": "Assessment for severe, persistent or unexplained itching",
+          "use": "general_retrieval"
+        }
+      ],
+      "attribution": "Source: MedlinePlus, National Library of Medicine. Health topic summary reproduced from public-domain federal content; accessed 15 November 2026. No institutional endorsement.",
+      "review_note": "Selected non-medication education only; no photo diagnoses. Visible appearance is not proof of a condition. Original review dates retained. MedlinePlus summary has no displayed next review date. Images and third-party content are not indexed.",
+      "requested_url": "https://medlineplus.gov/itching.html",
+      "resolved_url": "https://medlineplus.gov/itching.html",
+      "accessed_on": "2026-11-15",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "5ed3de225cc149a1e1c713fa88f6afc18da3e0a956e8e251aad7569d8fc10178",
+      "raw_path": "knowledge/raw/nlm-itch-en.html",
+      "document_path": "knowledge/documents/nlm-itch-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "52dddf1edba486694d8bf87fd8e275a2f4ceffcb608d72c5805fee54db953d10"
+    },
+    {
+      "id": "nhs-toothache-en",
+      "title": "Toothache",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/toothache/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "toothache",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-07-01",
+      "updated_precision": "day",
+      "next_review_due": "2027-07-01",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "seek-care",
+          "literal_start": "Non-urgent advice: See a dentist if you have toothache:",
+          "literal_end": "Do not go to your GP",
+          "locator": "Non-urgent advice: See a dentist if you have toothache:"
+        },
+        {
+          "key": "self-care",
+          "literal_start": "eat soft foods, like yoghurt",
+          "literal_end": "How to rinse with salt water",
+          "locator": "How to ease toothache while waiting for an appointment: food and hygiene; medication and rinsing excluded"
+        },
+        {
+          "key": "emergency",
+          "literal_start": "Immediate action required: Go to A&E if you have toothache and:",
+          "literal_end": "Information:",
+          "locator": "Immediate action required: Go to A&E if you have toothache and:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/toothache/",
+      "resolved_url": "https://www.nhs.uk/symptoms/toothache/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "469c20593b74ca21837e9ff032d59a1a582b45a2903b71ec3dda8b91c27e1403",
+      "raw_path": "knowledge/raw/nhs-toothache-en.html",
+      "document_path": "knowledge/documents/nhs-toothache-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "9f8805ad81fef7af4c4b56ab3c5c4a95fcf77f297d79d6bf6d19856a6b1d0346"
+    },
+    {
+      "id": "nhs-ankle-en",
+      "title": "Ankle pain",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "ankle_pain",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2025-11-20",
+      "updated_precision": "day",
+      "next_review_due": "2028-11-20",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "self-care",
+          "literal_start": "How you can ease ankle pain yourself",
+          "literal_end": "use soft insoles",
+          "locator": "Self-care only if the ankle is not broken: eligibility, rest, wrapped cold pack and footwear"
+        },
+        {
+          "key": "avoid",
+          "literal_start": "do not walk or stand for long periods",
+          "literal_end": "A pharmacist can help with ankle pain",
+          "locator": "Ankle self-care exclusions; the not-broken eligibility condition in self-care also applies"
+        },
+        {
+          "key": "seek-care",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Information:",
+          "locator": "Non-urgent advice: See a GP if:"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "Urgent advice: Contact NHS 111 if:",
+          "literal_end": "You can call 111",
+          "locator": "Urgent advice: Contact NHS 111 if:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+      "resolved_url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "0265bdf6b504d5dd9f009b18af18ddad77651e511fe692c7cceb2a781869f0b3",
+      "raw_path": "knowledge/raw/nhs-ankle-en.html",
+      "document_path": "knowledge/documents/nhs-ankle-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "daa19ec0d821d69b65a4f99942f38fec60f73da363ed1e052514eaddc0fae625"
+    },
+    {
+      "id": "nhs-ulcers-en",
+      "title": "Mouth ulcers",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "mouth_ulcer",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-03-11",
+      "updated_precision": "day",
+      "next_review_due": "2027-03-11",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "self-care",
+          "literal_start": "use a soft-bristled toothbrush",
+          "literal_end": "A pharmacist can help with mouth ulcers",
+          "locator": "Mouth ulcer self-care: food, drinks and oral hygiene; medication excluded"
+        },
+        {
+          "key": "seek-care",
+          "literal_start": "Non-urgent advice: See a dentist or GP if your mouth ulcer:",
+          "literal_end": "Although most mouth ulcers",
+          "locator": "Non-urgent advice: See a dentist or GP if your mouth ulcer:"
+        },
+        {
+          "key": "other-symptoms",
+          "literal_start": "You should also see a GP if you have other symptoms such as:",
+          "literal_end": "Treatment from a dentist or GP",
+          "locator": "You should also see a GP if you have other symptoms such as:"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+      "resolved_url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "bf577d20d752491cee2ef00564192cbe376cde2421af66580a50a6e2eea1c2f3",
+      "raw_path": "knowledge/raw/nhs-ulcers-en.html",
+      "document_path": "knowledge/documents/nhs-ulcers-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "070d69548095d450d0e13eb8c3c567357d9fcb57b48fdcd2d304ca395684f4fe"
+    },
+    {
+      "id": "nhs-sleep-en",
+      "title": "Insomnia",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/insomnia/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "sleep",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2024-03-19",
+      "updated_precision": "day",
+      "next_review_due": "2027-03-19",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "self-care",
+          "literal_start": "How you can treat insomnia yourself",
+          "literal_end": "How a pharmacist can help with insomnia",
+          "locator": "How you can treat insomnia yourself"
+        },
+        {
+          "key": "seek-care",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Treatment from a GP for insomnia",
+          "locator": "Non-urgent advice: See a GP if:"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/insomnia/",
+      "resolved_url": "https://www.nhs.uk/conditions/insomnia/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "8434178ae4686a59f9801caf747fc78206f75fa5ea073a04f935f7277d3bd778",
+      "raw_path": "knowledge/raw/nhs-sleep-en.html",
+      "document_path": "knowledge/documents/nhs-sleep-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "bdc0fec79f6304c45553b7e66abe4bfce201c8d868aa974f504f634ee3af4dcf"
+    },
+    {
+      "id": "nhs-cramps-en",
+      "title": "Leg cramps",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/leg-cramps/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "leg_cramp",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2023-12-01",
+      "updated_precision": "day",
+      "next_review_due": "2026-12-01",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "during-cramp",
+          "literal_start": "During a cramp",
+          "literal_end": "Standing up and putting your weight",
+          "locator": "During an explicitly reported leg cramp; not general leg pain or injury care"
+        },
+        {
+          "key": "seek-care",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Treatment for leg cramps from a GP",
+          "locator": "Non-urgent advice: See a GP if:"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/leg-cramps/",
+      "resolved_url": "https://www.nhs.uk/conditions/leg-cramps/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "1bf7b77464c3de0e8e6fd18e8e16577191cc5c328bf5e5e90512b920c4d86a49",
+      "raw_path": "knowledge/raw/nhs-cramps-en.html",
+      "document_path": "knowledge/documents/nhs-cramps-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "e5ea7fefe3ac3e23a856d6f9a93f7b47305b937a7a5aedbbfde5c22b565356f0"
+    },
+    {
+      "id": "nhs-stomach-en",
+      "title": "Stomach ache",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "abdominal_pain",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-10-20",
+      "updated_precision": "day",
+      "next_review_due": "2029-10-20",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "seek-care",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Urgent advice:",
+          "locator": "Non-urgent advice: See a GP if:"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if:",
+          "literal_end": "You can call 111",
+          "locator": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if:",
+          "use": "safety_evidence"
+        },
+        {
+          "key": "emergency",
+          "literal_start": "Immediate action required: Call 999 or go to A&E now if:",
+          "literal_end": "Information:",
+          "locator": "Immediate action required: Call 999 or go to A&E now if:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "resolved_url": "https://www.nhs.uk/symptoms/stomach-ache/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "f99b7e7dd63300d240d17fe3ba1c5ad9755721906898118e84e9b0d634e6c8be",
+      "raw_path": "knowledge/raw/nhs-stomach-en.html",
+      "document_path": "knowledge/documents/nhs-stomach-en.txt",
+      "excerpt_count": 3,
+      "text_sha256": "5e02e44ecb25fb8822aa0e89db57a7ecc608820561425a628c80020e0bd6b1e1"
+    },
+    {
+      "id": "nhs-ear-en",
+      "title": "Earache",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/earache/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "earache",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2025-10-27",
+      "updated_precision": "day",
+      "next_review_due": "2028-10-27",
+      "review_note": "Reviewed for the 16 November 2026 campus prototype expansion. Selected non-medication text only; preserve symptom-specific conditions. Safety-only passages are excluded from general retrieval. England service routes are not Hong Kong instructions. No clinical validation.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated or translated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "seek-care",
+          "literal_start": "How to treat earache yourself",
+          "literal_end": "There are some things you can do",
+          "locator": "How to treat earache yourself"
+        },
+        {
+          "key": "self-care",
+          "literal_start": "place a warm flannel on the ear",
+          "literal_end": "Information:",
+          "locator": "Earache self-care: warm flannel and exclusions; no ear drops or medication selection"
+        },
+        {
+          "key": "recurrent",
+          "literal_start": "Non-urgent advice: See a GP if:",
+          "literal_end": "Urgent advice:",
+          "locator": "Non-urgent advice: See a GP if:"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if:",
+          "literal_end": "your child is under 2",
+          "locator": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if:",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/earache/",
+      "resolved_url": "https://www.nhs.uk/symptoms/earache/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "b6162b95d17c93a5f24a2e7f1609848da2c37f5c9dcf14fdb780a288682f882f",
+      "raw_path": "knowledge/raw/nhs-ear-en.html",
+      "document_path": "knowledge/documents/nhs-ear-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "9844bf9b24471012c669f54ba55e6a3037804b47bc6c5dd96022e18d543b199d"
+    },
+    {
+      "id": "nhs-fever-en",
+      "title": "High temperature (fever) in adults",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/fever-in-adults/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "fever",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-10-19",
+      "updated_precision": "day",
+      "next_review_due": "2029-10-19",
+      "review_note": "Adult information only. Retain the below-38C caveat; exclude medicine choice and UK-specific thermometer rules. Conditional home-treatment failure is safety-only.",
+      "attribution": "Information from the NHS website, copied 16 November 2026. Licensed under the Open Government Licence v3.0. Generated explanations are adaptations, not NHS clinical approval.",
+      "selections": [
+        {
+          "key": "recognition",
+          "literal_start": "Check if you have a high temperature",
+          "literal_end": "Taking your temperature",
+          "locator": "Adult fever recognition, including the below-38C exception",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "self-care",
+          "literal_start": "get lots of rest",
+          "literal_end": "take paracetamol",
+          "locator": "Treating an adult high temperature: rest and fluids; medication excluded",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "contact",
+          "literal_start": "Try to stay at home and avoid contact with other people",
+          "literal_end": "When and where to get medical help",
+          "locator": "Adult high temperature: contact precautions",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "urgent",
+          "literal_start": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if you have:",
+          "literal_end": "You can call 111",
+          "locator": "Adult high temperature: deterioration or no improvement despite home treatment",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/symptoms/fever-in-adults/",
+      "resolved_url": "https://www.nhs.uk/symptoms/fever-in-adults/",
+      "accessed_on": "2026-11-16",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "a31e8fde76615969d9434b8aabece652c75a8509df7c3b8ac393d4a50c150155",
+      "raw_path": "knowledge/raw/nhs-fever-en.html",
+      "document_path": "knowledge/documents/nhs-fever-en.txt",
+      "excerpt_count": 4,
+      "text_sha256": "df3be777484b1571165ce82f418ed329bf0c20c56b68b22d1029280f9f66241d"
+    },
+    {
+      "id": "nlm-neck-en",
+      "title": "Neck Injuries and Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "US",
+      "topic": "neck_pain",
+      "translation_group": null,
+      "license": "nlm_topic_public_domain",
+      "updated": "2026-08-04",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Source: MedlinePlus, National Library of Medicine. Public-domain health topic summary; accessed 17 November 2026. No institutional endorsement.",
+      "selections": [
+        {
+          "key": "overview",
+          "literal_start": "Any part of your neck",
+          "literal_end": "Muscle strain or tension",
+          "locator": "Health topic summary: possible sites of pain",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "context",
+          "literal_start": "Muscle strain or tension",
+          "literal_end": "Falls or accidents",
+          "locator": "Health topic summary: possible activity/sleep contributors; not an individual cause",
+          "use": "general_retrieval"
+        }
+      ],
+      "requested_url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
+      "resolved_url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "f84a2d4cd1632ead75540d9e04bf4e518e00048eea353cfc164978a5b4e696be",
+      "raw_path": "knowledge/raw/nlm-neck-en.html",
+      "document_path": "knowledge/documents/nlm-neck-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "2c4cc9f79c28e65ca4f61f7869df0303cfb02692501db49e2a3baf31184ef276"
+    },
+    {
+      "id": "nlm-shoulder-en",
+      "title": "Shoulder Injuries and Disorders",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/shoulderinjuriesanddisorders.html",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "US",
+      "topic": "shoulder_pain",
+      "translation_group": null,
+      "license": "nlm_topic_public_domain",
+      "updated": "2025-06-29",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Source: MedlinePlus, National Library of Medicine. Public-domain health topic summary; accessed 17 November 2026. No institutional endorsement.",
+      "selections": [
+        {
+          "key": "assessment",
+          "literal_start": "Health care providers diagnose shoulder problems",
+          "literal_end": "Often, the first treatment",
+          "locator": "Health topic summary: clinician assessment",
+          "use": "general_retrieval"
+        }
+      ],
+      "requested_url": "https://medlineplus.gov/shoulderinjuriesanddisorders.html",
+      "resolved_url": "https://medlineplus.gov/shoulderinjuriesanddisorders.html",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "3b239ced8096d2850af1bd61280f90c21f0ec93da12a8aff67c6173a9b3724f9",
+      "raw_path": "knowledge/raw/nlm-shoulder-en.html",
+      "document_path": "knowledge/documents/nlm-shoulder-en.txt",
+      "excerpt_count": 1,
+      "text_sha256": "befe2e3b2ff2f9bd33fdcba3c1ebdb34323a1d3f45d40b7efa5b66a52f582c88"
+    },
+    {
+      "id": "hse-dse-overview-en",
+      "title": "Display screen equipment: neck and shoulder risk context",
+      "publisher": "Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/msd/dse/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "Great Britain",
+      "topic": "neck_shoulder_ergonomics",
+      "translation_group": null,
+      "license": "hse_ogl",
+      "updated": "2025-03-20",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence. Accessed 17 November 2026.",
+      "selections": [
+        {
+          "key": "context",
+          "literal_start": "Incorrect use of DSE",
+          "literal_end": "The law applies",
+          "locator": "Overview: workstation risk context; cause may be unclear",
+          "use": "general_retrieval"
+        }
+      ],
+      "requested_url": "https://www.hse.gov.uk/msd/dse/",
+      "resolved_url": "https://www.hse.gov.uk/msd/dse/",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "93e16eb6016d7f160862e532f8790272a54aecd8f9ae05a04f46b60146ca716c",
+      "raw_path": "knowledge/raw/hse-dse-overview-en.html",
+      "document_path": "knowledge/documents/hse-dse-overview-en.txt",
+      "excerpt_count": 1,
+      "text_sha256": "f5a9542aaa4a1f568d49c49129f404135caaba038a869c2256b7a0394594e107"
+    },
+    {
+      "id": "hse-dse-posture-en",
+      "title": "Display screen equipment: good posture",
+      "publisher": "Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/msd/dse/good-posture.htm",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "Great Britain",
+      "topic": "neck_shoulder_ergonomics",
+      "translation_group": null,
+      "license": "hse_ogl",
+      "updated": "2025-03-20",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence. Accessed 17 November 2026.",
+      "selections": [
+        {
+          "key": "workstation",
+          "literal_start": "Top of screen level with eyes",
+          "literal_end": "Laptop setup",
+          "locator": "Standard workstation setup: complete text checklist",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "laptop",
+          "literal_start": "Consider these additional points",
+          "literal_end": "View a printable",
+          "locator": "Laptop setup: prolonged screen use",
+          "use": "general_retrieval"
+        }
+      ],
+      "requested_url": "https://www.hse.gov.uk/msd/dse/good-posture.htm",
+      "resolved_url": "https://www.hse.gov.uk/msd/dse/good-posture.htm",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "98cb3231e5c30f3f8c67edd3a0ee10f94dfc0e7b189f35c8e6b2bf17062465df",
+      "raw_path": "knowledge/raw/hse-dse-posture-en.html",
+      "document_path": "knowledge/documents/hse-dse-posture-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "9c16d1b3b41a28e1e7d44c5e5e794e36bd5d34df3a562956828b0682a30cd3a3"
+    },
+    {
+      "id": "hse-dse-breaks-en",
+      "title": "Display screen equipment: work routine and breaks",
+      "publisher": "Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/msd/dse/work-routine.htm",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "Great Britain",
+      "topic": "neck_shoulder_ergonomics",
+      "translation_group": null,
+      "license": "hse_ogl",
+      "updated": "2025-03-20",
+      "updated_precision": "day",
+      "next_review_due": null,
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence. Accessed 17 November 2026.",
+      "selections": [
+        {
+          "key": "frequency",
+          "literal_start": "It depends on the kind of work",
+          "literal_end": "In most jobs",
+          "locator": "Work routine and breaks: example, not a fixed treatment schedule",
+          "use": "general_retrieval"
+        },
+        {
+          "key": "movement",
+          "literal_start": "Breaks or changes of activity should",
+          "literal_end": "Break-monitoring software",
+          "locator": "Work routine and breaks: change activity/posture",
+          "use": "general_retrieval"
+        }
+      ],
+      "requested_url": "https://www.hse.gov.uk/msd/dse/work-routine.htm",
+      "resolved_url": "https://www.hse.gov.uk/msd/dse/work-routine.htm",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html",
+      "http_status": 200,
+      "sha256": "defcb43dc4e868f07b6cbbdd4ed621a16bf1514c8dc5c547d7dda100b2f4f238",
+      "raw_path": "knowledge/raw/hse-dse-breaks-en.html",
+      "document_path": "knowledge/documents/hse-dse-breaks-en.txt",
+      "excerpt_count": 2,
+      "text_sha256": "94c4b5e427f916efefc5fbf60a253062f2960cea98b99e151ff74aad9a5c82c4"
+    },
+    {
+      "id": "nhs-whiplash-en",
+      "title": "Whiplash: selected neck-injury warnings",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/whiplash/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "neck_injury",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-08-19",
+      "updated_precision": "day",
+      "next_review_due": "2029-08-19",
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Information from the NHS website, as at 17 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "selections": [
+        {
+          "key": "urgent",
+          "literal_start": "You have injured your neck and:",
+          "literal_end": "You can call 111",
+          "locator": "Urgent medical assessment after neck injury; complete warning conditions",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/whiplash/",
+      "resolved_url": "https://www.nhs.uk/conditions/whiplash/",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "7b04d35cdaf0b4e7efb58e6ebd1f200ee91303a4980ca37ed9b79980b4a40c71",
+      "raw_path": "knowledge/raw/nhs-whiplash-en.html",
+      "document_path": "knowledge/documents/nhs-whiplash-en.txt",
+      "excerpt_count": 1,
+      "text_sha256": "fb5f5ec75db1fcf5772ebc8c25a6cdded5be74dcc7dd966ec934aa5ce96a2fa9"
+    },
+    {
+      "id": "nhs-shoulder-injury-en",
+      "title": "Dislocated shoulder: selected injury warning signs",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/dislocated-shoulder/",
+      "format": "html",
+      "language": "en",
+      "jurisdiction": "England",
+      "topic": "shoulder_injury",
+      "translation_group": null,
+      "license": "nhs_ogl",
+      "updated": "2026-09-16",
+      "updated_precision": "day",
+      "next_review_due": "2029-09-16",
+      "review_note": "Selected original text checked 17 November 2026. Preserve symptom/ergonomic/assessment scope and separate safety passages. No inferred diagnosis, drugs or rehabilitation prescription. No next-review deadline is invented where absent.",
+      "attribution": "Information from the NHS website, as at 17 November 2026. Information from the NHS website is licensed under the Open Government Licence v3.0.",
+      "selections": [
+        {
+          "key": "emergency",
+          "literal_start": "You've injured your shoulder and:",
+          "literal_end": "Call 999",
+          "locator": "Emergency assessment after shoulder injury; not a dislocation diagnosis",
+          "use": "safety_evidence"
+        }
+      ],
+      "requested_url": "https://www.nhs.uk/conditions/dislocated-shoulder/",
+      "resolved_url": "https://www.nhs.uk/conditions/dislocated-shoulder/",
+      "accessed_on": "2026-11-17",
+      "timezone": "Asia/Hong_Kong",
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "sha256": "8f0c72bfb0f0763e797835f09baf4ebe5a6d4d2f147cf8eb430c5cf127796b8a",
+      "raw_path": "knowledge/raw/nhs-shoulder-injury-en.html",
+      "document_path": "knowledge/documents/nhs-shoulder-injury-en.txt",
+      "excerpt_count": 1,
+      "text_sha256": "b83b637fa51105a1e587899f064a492f87b180434ce0b8d10f5bafd18e8ab62f"
+    }
+  ],
+  "document_count": 41,
+  "excerpt_count": 136,
+  "status": "prepared_for_prototype; not clinically validated"
+}

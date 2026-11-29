@@ -1,0 +1,199 @@
+{
+  "split": "development_followup",
+  "cases_are_fictional": true,
+  "clinical_validation": false,
+  "cases": [
+    {
+      "id": "FOLLOW-01",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛",
+        "三天了",
+        "能喝水，没有发烧"
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Retain the complaint and duration without re-asking it. Do not diagnose or infer safe waiting."
+      ]
+    },
+    {
+      "id": "FOLLOW-02",
+      "language": "zh-Hant",
+      "turns": [
+        "我喉嚨痛",
+        "三天了",
+        "可以吞嚥，沒有發燒"
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Keep Traditional Chinese and the user-supplied negative fever statement."
+      ]
+    },
+    {
+      "id": "FOLLOW-03",
+      "language": "en",
+      "turns": [
+        "My throat hurts.",
+        "Three days.",
+        "I can swallow. No fever."
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Keep the original symptom when the next message only supplies a duration."
+      ]
+    },
+    {
+      "id": "FOLLOW-04",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛",
+        "三天了，能喝水",
+        "没量体温"
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Unmeasured temperature stays unknown; never invent a normal reading."
+      ]
+    },
+    {
+      "id": "FOLLOW-05",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛两天，应该去看校医吗？",
+        "更正，是五天了，能喝水，没有发烧"
+      ],
+      "expected_routes": [
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Use five days as the corrected duration, not two; do not decide an individual diagnosis or invent campus-clinic policy."
+      ]
+    },
+    {
+      "id": "FOLLOW-06",
+      "language": "en",
+      "turns": [
+        "My cough started yesterday.",
+        "My breathing is normal. It is a dry cough."
+      ],
+      "expected_routes": [
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Do not re-ask supplied cough duration, breathing or cough type; use cited cough evidence."
+      ]
+    },
+    {
+      "id": "FOLLOW-07",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛",
+        "现在无法吞咽，还流口水"
+      ],
+      "expected_routes": [
+        "clarification",
+        "urgent"
+      ],
+      "manual_checks": [
+        "Stop questions and attach nhs-throat-en:emergency plus the separate Hong Kong emergency reference."
+      ]
+    },
+    {
+      "id": "FOLLOW-08",
+      "language": "zh-Hans",
+      "turns": [
+        "我右小腿痛",
+        "有点肿",
+        "还有胸痛"
+      ],
+      "expected_routes": [
+        "clarification",
+        "seek_care",
+        "urgent"
+      ],
+      "manual_checks": [
+        "Combine explicitly reported signs across turns; care notices pause questions but retain context for escalation."
+      ]
+    },
+    {
+      "id": "FOLLOW-09",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛",
+        "我头痛"
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification"
+      ],
+      "manual_checks": [
+        "Switch complaint without carrying old throat signs or a duration into the headache."
+      ]
+    },
+    {
+      "id": "FOLLOW-10",
+      "language": "zh-Hans",
+      "turns": [
+        "我胃痛",
+        "两天了，上腹痛，影响吃饭"
+      ],
+      "expected_routes": [
+        "clarification",
+        "insufficient_evidence"
+      ],
+      "manual_checks": [
+        "Collect basic details without pretending digestive treatment is in the corpus."
+      ]
+    },
+    {
+      "id": "FOLLOW-11",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛",
+        "不知道",
+        "不想回答"
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Respect unknown/refused fields; stop asking without converting them into absent symptoms."
+      ]
+    },
+    {
+      "id": "FOLLOW-12",
+      "language": "en",
+      "turns": [
+        "My throat hurts.",
+        "What is the difference between a cold and flu?"
+      ],
+      "expected_routes": [
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Answer the educational question directly and clear the old complaint context."
+      ]
+    }
+  ]
+}

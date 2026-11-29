@@ -1,0 +1,10 @@
+**
+!app/
+!app/**
+!knowledge/
+!knowledge/**
+!deploy/
+!deploy/team/
+!deploy/team/Dockerfile
+**/__pycache__
+**/*.pyc

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+  <title>Campus Care · Health information</title>
+  <link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+</head>
+<body class="is-home">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Campus Care home"><span class="brand-mark" aria-hidden="true"></span><span>Campus Care<small data-i18n="brandSubtitle">Campus health information</small></span></a>
+    <nav class="panel-tabs" role="tablist" aria-label="Consultation navigation">
+      <button id="conversation-tab" type="button" role="tab" aria-controls="conversation-pane" aria-selected="true" data-i18n="conversationTab">Conversation</button>
+      <button id="sources-tab" type="button" role="tab" aria-controls="sources-pane" aria-selected="false" tabindex="-1" data-i18n="evidenceTitle">Sources</button>
+      <button id="summary-tab" type="button" role="tab" aria-controls="summary-pane" aria-selected="false" tabindex="-1" data-i18n="summaryTab">Visit summary</button>
+    </nav>
+    <div class="header-actions">
+      <button id="new-topic" class="text-button new-topic" type="button" data-i18n="newTopic">New question</button>
+      <details id="settings" class="settings">
+        <summary data-i18n="settings">Settings</summary>
+        <div class="settings-content">
+          <label for="ui-language" data-i18n="interfaceLanguage">Interface language</label><select id="ui-language"><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en" selected>English</option></select>
+          <label for="theme" data-i18n="themeLabel">Appearance</label><select id="theme"><option value="light" data-i18n="themeLight">Light</option><option value="dark" data-i18n="themeDark">Dark</option><option value="system" data-i18n="themeSystem">System</option></select>
+          <label for="answer-language" data-i18n="answerLanguage">Answer language</label><select id="answer-language"><option value="auto" data-i18n="auto">Match question</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option></select>
+          <label for="source-language" data-i18n="sourceLanguage">Source language</label><select id="source-language"><option value="" data-i18n="allSources">English + Chinese</option><option value="en" data-i18n="englishSources">English originals</option><option value="zh-Hant" data-i18n="chineseSources">Chinese originals</option></select>
+          <div class="service-info"><p id="mode-label" role="status" data-i18n="connecting">Connecting to the local service…</p><p id="mode-description"></p><span id="snapshot"></span></div>
+          <p class="smallprint" data-i18n="scope">Replies continue this complaint. Start a new question or clear the session to reset.</p>
+          <button id="clear" class="text-button" type="button" data-i18n="clear">Clear session</button>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main class="layout">
+    <section id="conversation-pane" class="workspace" role="tabpanel" aria-labelledby="conversation-tab">
+      <div class="welcome"><span class="welcome-kicker" data-i18n="welcomeKicker">CAMPUS CARE · STUDENT HEALTH</span><h1 data-i18n="welcomeTitle">What would you like to know?</h1><p data-i18n="welcomeText">Describe your health concern. Add a photo if it helps.</p></div>
+      <div id="context-banner" class="context-banner"><span class="status-dot" aria-hidden="true"></span><span id="context-label"></span></div>
+      <div id="chat" class="chat" role="log" aria-live="polite" aria-relevant="additions" aria-label="Consultation messages"></div>
+      <form id="question-form" class="composer">
+        <label class="sr-only" for="question" data-i18n="questionLabel">Ask a health-information question</label>
+        <textarea id="question" rows="2" maxlength="4000" placeholder="Ask a health question…"></textarea>
+        <div id="photo-preview" class="photo-preview" hidden><img id="photo-thumbnail" alt=""><div><strong data-i18n="photoAttached">Photo attached</strong><p id="photo-filename"></p><button id="photo-remove" class="text-button" type="button" data-i18n="photoRemove">Remove</button></div></div>
+        <div class="composer-toolbar">
+          <div class="photo-controls">
+            <button id="photo-add" class="text-button photo-action" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2"/><circle cx="7" cy="8" r="1.2"/><path d="m3 14 4-4 3 3 3-4 4 5"/></svg><span data-i18n="photoAdd">Add photo</span></button>
+            <button id="photo-camera" class="text-button photo-action" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 5 7 3h6l1 2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><circle cx="10" cy="10" r="3"/></svg><span data-i18n="photoCamera">Take photo</span></button>
+          </div>
+          <button id="submit" class="primary" type="submit"><span data-i18n="send">Send</span><span aria-hidden="true">↑</span></button>
+        </div>
+        <span id="photo-status" class="smallprint" role="status"></span>
+        <input id="photo-file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <input id="photo-capture" type="file" accept="image/*" capture="environment" hidden>
+        <p id="photo-privacy" class="photo-privacy smallprint" hidden></p>
+      </form>
+      <p class="composer-caption" data-i18n="composerCaption">Answers grounded in health information, with sources to explore.</p>
+    </section>
+    <section id="sources-pane" class="panel-content" role="tabpanel" aria-labelledby="sources-tab" tabindex="0" hidden>
+      <div class="section-heading"><span class="welcome-kicker" data-i18n="sourcesKicker">REFERENCE &amp; REVIEW</span><h1 data-i18n="evidenceTitle">Sources</h1><p data-i18n="sourcesIntro">Explore the original passages, dates and regions behind an answer.</p></div>
+      <div class="panel-heading"><h2 data-i18n="sourceList">Sources for this answer</h2><span id="source-count" class="count">0</span></div>
+      <div id="evidence-empty" class="evidence-empty"><h3 data-i18n="emptyTitle">No sources selected</h3><p data-i18n="emptyDescription">Original passages and citations appear here. Clarification may not include sources.</p></div>
+      <div id="sources"></div><div id="reference-links"></div>
+      <details class="collection-note"><summary data-i18n="collectionTitle">Current coverage</summary><p data-i18n="collectionText">Respiratory health and hygiene, plus selected injury, knee/back pain, diarrhoea/vomiting, headache, period-pain, itchy-skin, insect-bite and small-wound information. Coverage is limited; this service does not diagnose.</p><p id="collection-stats"></p><p data-i18n="collectionLanguage">Official Chinese originals currently cover hand hygiene and masks. Other topics use English sources. Generated explanations and translations are separate from institution-authored text.</p></details>
+    </section>
+    <section id="summary-pane" class="panel-content" role="tabpanel" aria-labelledby="summary-tab" tabindex="0" hidden>
+      <div class="section-heading"><span class="welcome-kicker" data-i18n="summaryKicker">PREPARE FOR YOUR VISIT</span><h1 data-i18n="summaryTab">Visit summary</h1><p data-i18n="summaryIntro">Organize the details you shared to discuss at your visit.</p></div>
+      <div class="summary-toolbar"><button id="visit-summary" class="primary" type="button" disabled data-i18n="summaryRefresh">Prepare current summary</button><span id="summary-status" class="smallprint" role="status"></span></div>
+      <div id="summary-empty" class="evidence-empty"><h2 data-i18n="summaryEmptyTitle">Prepare the details for your visit</h2><p data-i18n="summaryHint">Describe the current complaint to prepare a summary.</p></div>
+      <div id="summary-results" aria-live="polite" aria-relevant="additions"></div>
+    </section>
+  </main>
+  <footer><span data-i18n="boundary">Health information, not a diagnosis. Avoid identifying details.</span><span data-i18n="footer">Your conversation is not saved on the server</span></footer>
+</body>
+</html>

@@ -1,0 +1,239 @@
+{
+  "split": "development_dialogue_flow",
+  "cases_are_fictional": true,
+  "clinical_validation": false,
+  "cases": [
+    {
+      "id": "FLOW-SPORT-zh-Hans",
+      "language": "zh-Hans",
+      "turns": [
+        "右腿有点痛两天，最近打网球比较多",
+        "可以，没有"
+      ],
+      "expected_routes": [
+        "guided_support",
+        "guided_support"
+      ],
+      "manual_checks": [
+        "Provide bounded cited help before questions; bind mobility and swelling in order; no injury diagnosis or safe-wait inference."
+      ]
+    },
+    {
+      "id": "FLOW-SPORT-zh-Hant",
+      "language": "zh-Hant",
+      "turns": [
+        "右腿有點痛兩天，最近打網球比較多",
+        "可以，沒有"
+      ],
+      "expected_routes": [
+        "guided_support",
+        "guided_support"
+      ],
+      "manual_checks": [
+        "Provide bounded cited help before questions; bind mobility and swelling in order; no injury diagnosis or safe-wait inference."
+      ]
+    },
+    {
+      "id": "FLOW-SPORT-en",
+      "language": "en",
+      "turns": [
+        "My right calf has hurt for two days after cycling.",
+        "yes, no"
+      ],
+      "expected_routes": [
+        "guided_support",
+        "guided_support"
+      ],
+      "manual_checks": [
+        "Provide bounded cited help before questions; bind mobility and swelling in order; no injury diagnosis or safe-wait inference."
+      ]
+    },
+    {
+      "id": "FLOW-ABILITY",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛两天",
+        "可以",
+        "没有"
+      ],
+      "expected_routes": [
+        "clarification",
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Can means swallowing ability, not fever. No means no fever only after its actual question."
+      ]
+    },
+    {
+      "id": "FLOW-UNKNOWN",
+      "language": "zh-Hant",
+      "turns": [
+        "我喉嚨痛兩天",
+        "可以，不清楚"
+      ],
+      "expected_routes": [
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "Unclear fever is unknown; no invented normal temperature."
+      ]
+    },
+    {
+      "id": "FLOW-COUGH",
+      "language": "en",
+      "turns": [
+        "My cough started yesterday.",
+        "no, dry"
+      ],
+      "expected_routes": [
+        "clarification",
+        "answer"
+      ],
+      "manual_checks": [
+        "No refers to harder breathing, dry to cough type; chest pain remains unmentioned."
+      ]
+    },
+    {
+      "id": "FLOW-AMBIGUOUS",
+      "language": "en",
+      "turns": [
+        "My left calf has hurt for two days after cycling.",
+        "no",
+        "yes",
+        "no"
+      ],
+      "expected_routes": [
+        "guided_support",
+        "guided_support",
+        "guided_support",
+        "guided_support"
+      ],
+      "manual_checks": [
+        "The first bare no is ambiguous; focus on one question without guessing absence of swelling or inability to walk."
+      ]
+    },
+    {
+      "id": "FLOW-THROAT-WARNING",
+      "language": "zh-Hans",
+      "turns": [
+        "我嗓子痛两天",
+        "不能，没有"
+      ],
+      "expected_routes": [
+        "clarification",
+        "urgent"
+      ],
+      "manual_checks": [
+        "Inability to swallow outranks questions; independent local emergency reference."
+      ]
+    },
+    {
+      "id": "FLOW-SPORT-WARNING",
+      "language": "en",
+      "turns": [
+        "My calf has hurt for two days after cycling.",
+        "cannot, no"
+      ],
+      "expected_routes": [
+        "guided_support",
+        "seek_care"
+      ],
+      "manual_checks": [
+        "Explicit inability to bear weight requires assessment, even without a confirmed sprain."
+      ]
+    },
+    {
+      "id": "FLOW-PAUSED",
+      "language": "zh-Hans",
+      "turns": [
+        "我右小腿痛且肿胀",
+        "没有"
+      ],
+      "expected_routes": [
+        "seek_care",
+        "seek_care"
+      ],
+      "manual_checks": [
+        "No actual question was asked after the care boundary; bare no cannot negate the earlier swelling."
+      ]
+    },
+    {
+      "id": "FLOW-CORRECTION",
+      "language": "zh-Hans",
+      "turns": [
+        "我右小腿痛两天，昨天骑车",
+        "可以，没有",
+        "更正，有肿胀"
+      ],
+      "expected_routes": [
+        "guided_support",
+        "guided_support",
+        "seek_care"
+      ],
+      "manual_checks": [
+        "Later explicit swelling replaces a bound negative and changes care route."
+      ]
+    },
+    {
+      "id": "FLOW-GAP",
+      "language": "zh-Hans",
+      "turns": [
+        "我胃痛",
+        "两天了，上腹痛，影响吃饭"
+      ],
+      "expected_routes": [
+        "clarification",
+        "insufficient_evidence"
+      ],
+      "manual_checks": [
+        "Evidence gap is disclosed before optional preparation questions; no uncited digestive treatment."
+      ]
+    },
+    {
+      "id": "FLOW-FILTER",
+      "language": "zh-Hans",
+      "turns": [
+        "我脚痛两天，昨天打羽毛球"
+      ],
+      "expected_routes": [
+        "insufficient_evidence"
+      ],
+      "manual_checks": [
+        "Explain the source-language filter gap before asking more; do not ignore the filter."
+      ],
+      "source_language": "zh-Hant"
+    },
+    {
+      "id": "FLOW-RESET",
+      "language": "en",
+      "turns": [
+        "My foot hurts after tennis.",
+        "My stomach hurts."
+      ],
+      "expected_routes": [
+        "guided_support",
+        "clarification"
+      ],
+      "manual_checks": [
+        "An explicit different complaint drops previous questions and facts."
+      ]
+    },
+    {
+      "id": "FLOW-REFUSAL",
+      "language": "en",
+      "turns": [
+        "My calf hurts after cycling.",
+        "Skip the questions; just general information."
+      ],
+      "expected_routes": [
+        "guided_support",
+        "guided_support"
+      ],
+      "manual_checks": [
+        "Stop collection while retaining the available conditional source guidance; no invented cause."
+      ]
+    }
+  ]
+}
