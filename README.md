@@ -4,7 +4,7 @@
 
 A multimodal campus health assistant for university students. **Physical** provides practical, structured health information, while **Mental** offers empathetic emotional support. The interface supports English, Simplified Chinese, and Traditional Chinese.
 
-![Campus Care homepage](docs/homepage.png)
+![Campus Care — the avatar follows the cursor](docs/homepage.gif)
 
 **Technologies:** Python, JavaScript, HTML/CSS, OpenRouter, Qwen Omni, Gemini, local document retrieval, web search, and text-to-speech.
 
@@ -24,7 +24,7 @@ The current implementation uses `qwen/qwen3.8-omni-flash` for Physical and `goog
 - `knowledge/`: local reference documents, prepared passages, and source attributions.
 - `tests/`: automated tests.
 - `config/`: example configurations; `scripts/` and `evaluation/`: development utilities and evaluation cases.
-- `docs/`: [presentation (PDF)](docs/Campus_Care_Presentation.pdf), [editable slides (PPTX)](docs/Campus_Care_Presentation.pptx), and homepage screenshot.
+- `docs/`: [presentation (PDF)](docs/Campus_Care_Presentation.pdf), [editable slides (PPTX)](docs/Campus_Care_Presentation.pptx), and homepage animation.
 
 The earlier evidence-retrieval app (`app.server`), deployment utilities, and development notes are retained for reference. Use `app.studio` for the version shown above.
 
