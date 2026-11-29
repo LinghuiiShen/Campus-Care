@@ -63,9 +63,3 @@ python3 -m unittest discover -s tests -v
 ```
 
 Tests check software behavior, not clinical accuracy. Conversation memory is limited to the current session. Campus Care is an educational prototype, not a substitute for professional medical or mental health care.
-
-## Team
-
-Shen Linghui · Yuan Haoming · Chen Yangxuan
-
-Developed as a group project in [COMP4431-CampusCare](https://github.com/Llleeeo/COMP4431-CampusCare). This repository contains the Physical/Mental presentation version based on commit `9363523`.
