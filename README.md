@@ -24,7 +24,7 @@ The current implementation uses `qwen/qwen3.8-omni-flash` for Physical and `goog
 - `knowledge/`: local reference documents, prepared passages, and source attributions.
 - `tests/`: automated tests.
 - `config/`: example configurations; `scripts/` and `evaluation/`: development utilities and evaluation cases.
-- `docs/`: [presentation (PDF)](docs/Campus_Care_Presentation.pdf), [editable slides (PPTX)](docs/Campus_Care_Presentation.pptx), and homepage animation.
+- `docs/`: [presentation (PDF)](docs/Campus_Care_Presentation.pdf), and homepage animation.
 
 The earlier evidence-retrieval app (`app.server`), deployment utilities, and development notes are retained for reference. Use `app.studio` for the version shown above.
 
